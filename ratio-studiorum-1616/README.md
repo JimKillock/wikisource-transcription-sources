@@ -132,21 +132,42 @@ python3 ~/projects/wikisource-transcription-tools/wstools.py books camena fetch 
 2. Create `Liber:Ratio atque institutio studiorum SI 1616 bsb10569619.pdf` on
    la.wikisource with `book.conf` settings, then
    `wstools.py books pagelist -c book.conf --plan pagelist-plan.json --apply`.
-3. `wstools.py books camena align -c book.conf` — the offline matcher finds
-   40–60 % of each scan's words on these noisy scans, so most pages will be
-   flagged weak and need the vision model configured in `ws.conf`
-   (`[defaults] camena = ollama:…` or `openai:…`). Scans 5–8 (pages 1, 1v, 2,
-   2v) need special care: one CAMENA page covers two scans there.
+3. `wstools.py books camena align -c book.conf` — on these noisy scans the
+   offline matcher finds a median 57 % of each page's words (67 of 167 pages
+   at 60 % or more, see Test log), so the other 100 pages go to the vision
+   model configured in `ws.conf` (`[defaults] camena = ollama:…` or
+   `openai:…`; the model must accept images). Scans 5–8 (pages 1, 1v, 2, 2v)
+   are aligned once the pagelist gives their labels: one CAMENA page covers
+   two scans there, and each scan is matched in its half of the page.
 4. Proofread, `wstools.py books camena promote`, then `wstools.py books upload`.
 
 ## Test log (27 December 2026)
 
+Tools at `wikisource-transcription-tools` `main` `5c9a571` (the `books camena`
+align changes of PRs #16 and #17).
+
 - `books camena fetch`: 169 printed pages, 1–169, no gaps, parser `tei`,
   licence CC BY-SA.
-- `books camena align --offset 6 --pages 9-26 --agent off`: drafts for
-  printed pages 3–20 with 42–60 % word coverage; pages 24–26 fell below 15 %
-  after the matcher drifted. With `--offset 6` the first scans map one page
-  too early (scan 7 → page 1, but scan 7 is page 2), because pages 1 and 2
-  have unnumbered versos.
+- `books camena align -c book.conf --offset 6 --pages 9-175 --agent off`
+  (printed pages 3–169, 167 scans, the text layer of the local PDF): drafts
+  for all 167 pages. Median coverage 0.57 (mean 0.56): 67 pages at 0.6 or
+  more, 100 weak, 24 below 0.45. Every low page matches its own CAMENA page
+  best; the weakest (printed pages 65, 121, 138, 158, 164 and 167, 0.11–0.29)
+  are dense or badly printed pages whose OCR fails, so they need the vision
+  model.
+- Report flags: 100 weak matches; 141 page joins (a page that does not end a
+  sentence, as expected in running rules and paragraphs); 24 overlaps of the
+  scan before (the 40-word margin that neighbouring page windows share, also
+  expected); one "ends mid-sentence and the next scan has no draft" (page
+  169, the last text page; scan 176 is blank).
+- With the first matcher (PR #16 merged, no page windows) the same run
+  reached the end of the edition at printed page 94 and the scans after it
+  found few words: median coverage 0.06, 32 of 167 pages at 0.6 or more, 135
+  weak. Three changes fixed this: folded word keys (long ſ read as `f`, æ as
+  `e`/`z`), span ends trimmed of words that recur later in the edition, and
+  each scan matched in its own printed page's window.
+- With `--offset 6` scans 5–8 map one page too early (scan 7 → page 1, but
+  scan 7 is page 2), because pages 1 and 2 have unnumbered versos; they are
+  aligned once the Liber pagelist gives 1v and 2v.
 - The sandbox proxy offered no vision-capable model, so the agent stage was
   not run here.
