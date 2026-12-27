@@ -1,0 +1,89 @@
+{{titulus2
+|OperaeTitulus= Vulgata Clementina
+|OperaeWikiPagina= Vulgata Clementina
+|SubTitulus= Ordo Librorum}}
+{{Liber
+|Ante= Errata
+|AnteNomen= Vulgata Clementina/Errata
+|Post= Prologus Galeatus, sive in libros Regum
+|PostNomen= Vulgata Clementina/Prologus Galeatus, sive in libros Regum praefatio
+}}
+
+==Ordo librorum Veteris Testamenti==
+
+* Genesis
+* Exodus
+* Leviticus
+* Numeri
+* Deuteronomium
+* Iosue
+* Liber Judicum
+* Ruth
+* Regum I
+* Regum II
+* Regum III
+* Regum IIII
+* Paralipomenon I
+* Paralipomenon II
+* Esdrae I
+* Esdrae II
+* Tobias
+* Judith
+* Esther
+* Job
+* Liber Psalmorum
+* Proverbia Salomonis
+* Ecclesiastes
+
+* Canticum Canticorum
+* Liber Sapientiae
+* Ecclesiasticus
+* Isaiae Prophetia
+* Jeremiae
+* Baruch
+* Ezechielis
+* Danielis
+* Osee
+* Joelis
+* Amos
+* Abdiæ
+* Jonæ
+* Michææ
+* Nahum
+* Habacuc
+* Sophoniæ
+* Aggæi
+* Zachariæ
+* Malachiæ
+* Machabæorum I
+* Machabæorum II
+
+==Ordo librorum Novi Testamenti==
+
+* Evangelium secundum Matthaeum
+* Evangelium secundum Marcum
+* Evangelium secundum Lucam
+* Evangelium secundum Joannem
+* Acta Apostolorum
+* Pauli Epistola ad Romanos
+* Ad Corinthios I
+* Ad Corinthios II
+* Ad Galathas
+* Ad Ephesios
+* Ad Philippenses
+* Ad Colossenses
+* Ad Thessalonicenses I
+* Ad Thessalonicenses II
+* Ad Timotheum I
+* Ad Timotheum II
+* Ad Titum
+* Ad Philemonem
+* Ad Hebraeos
+* Jacobi Epistola
+* Petri Epistola I
+* Petri Epistola II
+* Joannis Epistola I
+* Joannis Epistola II
+* Joannis Epistola III
+* Juda Epistola
+* Apocalypsis

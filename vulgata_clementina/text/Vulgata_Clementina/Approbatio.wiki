@@ -1,0 +1,12 @@
+{{titulus2
+ |OperaeTitulus= Vulgata Clementina
+ |OperaeWikiPagina= Vulgata Clementina
+ |SubTitulus= Approbatio (2006)}}
+{{Liber
+|Post= Præfatio hujus editionis (2004)
+|PostNomen= Vulgata Clementina/Praefatio hujus editionis
+}}
+
+{{Center|The Bishops' Conference of England and Wales gives its approval}}
+{{Center|to the publication of Biblia Sacra juxta Vulgatam Clementinam.}}
+{{Center|'''Published with approbation. CBCEW, 9th January 2006.'''}}

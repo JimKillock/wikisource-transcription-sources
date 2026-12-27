@@ -1,0 +1,155 @@
+{{TextQuality|100%}}
+{{titulus
+| OperaeTitulus=Vulgata Clementina
+| Scriptor=
+| Editio=''Biblia Sacra Vulgatæ Editionis, Sixti V [[w:Pontifex Maximus|P. M.]] iussu recognita atque edita.'' Romae. Ex Typographia Vaticana. M. D. XCVIII. [id est 1598]
+| Fons=<br>
+* Biblia Sacra et Praefationes Editionis Clementinae: transcripta ''The Clementine Vulgate Project'' ([http://vulsearch.sourceforge.net/index.html sourceforge.net], [https://bitbucket.org/clementinetextproject/text/downloads/ bitbucket.org]), quae novissime commutata sunt die 2021-02-07, dominioque publico ab auctoribus dicata, visa die 2021-02-28.
+* Praefationes Hieronymi, Apocryphi Libri et Appendices: Internet Archive, [https://archive.org/details/bub_gb_bPXlOFEn6NYC/page/n3/mode/2up imagines Bibliorum ipsorum], additae die 2014-11-19, dominioque publico ab imaginum additoribus dicatae, visae die 2021-02-28.
+| AnnusMonstratus= editione tertia, AD 1598 <br>(prima, AD 1592)
+| Annus=1598
+| Genera=Vulgata
+}}
+
+
+==Præfationes==
+''The Clementine Vulgate Project'', 2021
+
+===De ''The Clementine Vulgate Project''===
+
+* [[Vulgata Clementina/Approbatio|Approbatio (2006)]]
+* [[Vulgata Clementina/Praefatio hujus editionis|Præfatio hujus editionis (2004)]]
+
+===De Bibliis Sacris===
+
+* [[Vulgata Clementina/Decreta Concilii Tridentini|Decreta Concilii Tridentini]]
+* [[Vulgata Clementina/Constitutio Clementis VIII|Constitutio Clementis VIII]]
+* [[Vulgata Clementina/Praefatio ad lectorem officialis|Præfatio ad lectorem officialis]]
+
+==Biblia Sacra==
+''The Clementine Vulgate Project'', 2021
+
+===Vetus Testamentum===
+* [[Vulgata Clementina/Liber Genesis|Liber Genesis]]
+* [[Vulgata Clementina/Liber Exodus|Liber Exodus]]
+* [[Vulgata Clementina/Liber Leviticus|Liber Leviticus]]
+* [[Vulgata Clementina/Liber Numeri|Liber Numeri]]
+* [[Vulgata Clementina/Liber Deuteronomii|Liber Deuteronomii]]
+* [[Vulgata Clementina/Liber Josue|Liber Josue]]
+* [[Vulgata Clementina/Liber Judicum|Liber Judicum]]
+* [[Vulgata Clementina/Liber Ruth|Liber Ruth]]
+* [[Vulgata Clementina/Liber I Regum|Liber I Regum]] (''sive I Samuelis'')
+* [[Vulgata Clementina/Liber II Regum|Liber II Regum]] (''sive II Samuelis'')
+* [[Vulgata Clementina/Liber III Regum|Liber III Regum]] (''sive I Regum nunc'')
+* [[Vulgata Clementina/Liber IV Regum|Liber IV Regum]] (''sive II Regum nunc'')
+* [[Vulgata Clementina/Liber I Paralipomenon|Liber I Paralipomenon]]
+* [[Vulgata Clementina/Liber II Paralipomenon|Liber II Paralipomenon]]
+* [[Vulgata Clementina/Liber I Esdrae|Liber I Esdræ]]
+* [[Vulgata Clementina/Liber II Esdrae|Liber II Esdræ]] (''sive Nehemiæ'')
+* [[Vulgata Clementina/Liber Tobiae|Liber Tobiæ]]
+* [[Vulgata Clementina/Liber Judith|Liber Judith]]
+* [[Vulgata Clementina/Liber Esther|Liber Esther]]
+* [[Vulgata Clementina/Liber Job|Liber Job]]
+* [[Vulgata Clementina/Liber Psalmorum|Liber Psalmorum]]
+* [[Vulgata Clementina/Liber Proverbiorum|Liber Proverbiorum]]
+* [[Vulgata Clementina/Liber Ecclesiastes|Liber Ecclesiastes]]
+* [[Vulgata Clementina/Canticum Canticorum|Canticum Canticorum]]
+* [[Vulgata Clementina/Liber Sapientiae|Liber Sapientiæ]]
+* [[Vulgata Clementina/Liber Ecclesiasticus|Liber Ecclesiasticus]]
+* [[Vulgata Clementina/Prophetia Isaiae|Prophetia Isaiæ]]
+* [[Vulgata Clementina/Prophetia Jeremiae|Prophetia Jeremiæ]]
+* [[Vulgata Clementina/Lamentationes|Lamentationes]]
+* [[Vulgata Clementina/Prophetia Baruch|Prophetia Baruch]]
+* [[Vulgata Clementina/Prophetia Ezechielis|Prophetia Ezechielis]]
+* [[Vulgata Clementina/Prophetia Danielis|Prophetia Danielis]]
+* [[Vulgata Clementina/Prophetia Osee|Prophetia Osee]]
+* [[Vulgata Clementina/Prophetia Joel|Prophetia Joel]]
+* [[Vulgata Clementina/Prophetia Amos|Prophetia Amos]]
+* [[Vulgata Clementina/Prophetia Abdiae|Prophetia Abdiæ]]
+* [[Vulgata Clementina/Prophetia Jona|Prophetia Jona]]
+* [[Vulgata Clementina/Prophetia Michaeae|Prophetia Michææ]]
+* [[Vulgata Clementina/Prophetia Nahum|Prophetia Nahum]]
+* [[Vulgata Clementina/Prophetia Habacuc|Prophetia Habacuc]]
+* [[Vulgata Clementina/Prophetia Sophoniae|Prophetia Sophoniæ]]
+* [[Vulgata Clementina/Prophetia Aggaei|Prophetia Aggæi]]
+* [[Vulgata Clementina/Prophetia Zachariae|Prophetia Zachariæ]]
+* [[Vulgata Clementina/Prophetia Malachiae|Prophetia Malachiæ]]
+* [[Vulgata Clementina/Liber I Machabaeorum|Liber I Machabæorum]]
+* [[Vulgata Clementina/Liber II Machabaeorum|Liber II Machabæorum]]
+
+===Novum Testamentum===
+* [[Vulgata Clementina/Evangelium Secundum Matthaeum|Evangelium Secundum Matthæum]]
+* [[Vulgata Clementina/Evangelium Secundum Marcum|Evangelium Secundum Marcum]]
+* [[Vulgata Clementina/Evangelium Secundum Lucam|Evangelium Secundum Lucam]]
+* [[Vulgata Clementina/Evangelium Secundum Joannem|Evangelium Secundum Joannem]]
+* [[Vulgata Clementina/Acta Apostolorum|Acta Apostolorum]]
+* [[Vulgata Clementina/Pauli Epistola ad Romanos|Pauli Epistola ad Romanos]]
+* [[Vulgata Clementina/Pauli Epistola ad Corinthios I|Pauli Epistola ad Corinthios I]]
+* [[Vulgata Clementina/Pauli Epistola ad Corinthios II|Pauli Epistola ad Corinthios II]]
+* [[Vulgata Clementina/Pauli Epistola ad Galatas|Pauli Epistola ad Galatas]]
+* [[Vulgata Clementina/Pauli Epistola ad Ephesios|Pauli Epistola ad Ephesios]]
+* [[Vulgata Clementina/Pauli Epistola ad Philippenses|Pauli Epistola ad Philippenses]]
+* [[Vulgata Clementina/Pauli Epistola ad Colossenses|Pauli Epistola ad Colossenses]]
+* [[Vulgata Clementina/Pauli Epistola ad Thessalonicenses I|Pauli Epistola ad Thessalonicenses I]]
+* [[Vulgata Clementina/Pauli Epistola ad Thessalonicenses II|Pauli Epistola ad Thessalonicenses II]]
+* [[Vulgata Clementina/Pauli Epistola ad Timotheum I|Pauli Epistola ad Timotheum I]]
+* [[Vulgata Clementina/Pauli Epistola ad Timotheum II|Pauli Epistola ad Timotheum II]]
+* [[Vulgata Clementina/Pauli Epistola ad Titum|Pauli Epistola ad Titum]]
+* [[Vulgata Clementina/Pauli Epistola ad Philemonem|Pauli Epistola ad Philemonem]]
+* [[Vulgata Clementina/Pauli Epistola ad Hebraeos|Pauli Epistola ad Hebræos]]
+* [[Vulgata Clementina/Jacobi Epistola|Jacobi Epistola]]
+* [[Vulgata Clementina/Petri Epistola I|Petri Epistola I]]
+* [[Vulgata Clementina/Petri Epistola II|Petri Epistola II]]
+* [[Vulgata Clementina/Joannis Epistola I|Joannis Epistola I]]
+* [[Vulgata Clementina/Joannis Epistola II|Joannis Epistola II]]
+* [[Vulgata Clementina/Joannis Epistola III|Joannis Epistola III]]
+* [[Vulgata Clementina/Juda Epistola|Juda Epistola]]
+* [[Vulgata Clementina/Apocalypsis|Apocalypsis]]
+
+==Reliqua quæ continentur==
+''E Bibliis ipsis'', 1598
+
+* [[Vulgata Clementina/Errata|Errata]]
+* [[Vulgata Clementina/Ordo librorum|Ordo librorum]]
+
+===Hieronymi præfationes===
+* [[Vulgata Clementina/Hieronymi Prologus Galeatus|Prologus Galeatus, sive in libros Regum]]
+* [[Vulgata Clementina/Hieronymus Paulino|Hieronymus Paulino]]
+
+* [[Vulgata Clementina/Ad Desiderium in Pentateuchum praefatio|Ad Desiderium in Pentateuchum Moysi]]
+* [[Vulgata Clementina/In Josue praefatio|In Josue]]
+* [[Vulgata Clementina/In librum Paralipomenon praefatio|In librum Paralipomenon]]
+* [[Vulgata Clementina/Ad Domnionem et Rogatianum in librum Paralipomenon praefatio|Ad Domnionem et Rogatianum in librum Paralipomenon]]
+* [[Vulgata Clementina/Ad Domnionem et Rogatianum in Esdram et Nehemiam praefatio|Ad Domnionem et Rogatianum in Esdram et Nehemiam]]
+* [[Vulgata Clementina/Ad Chromatium et Eliodorum in Tobiam praefatio|Ad Chromatium et Eliodorum in Tobiam]]
+* [[Vulgata Clementina/In librum Judith praefatio|In librum Judith]]
+* [[Vulgata Clementina/In librum Esther praefatio|In librum Esther]]
+* [[Vulgata Clementina/In librum Job praefatio|In librum Job]]
+* [[Vulgata Clementina/Alia praefatio|Alia præfatio]]
+* [[Vulgata Clementina/In Psalterium praefatio|In Psalterium, quod secundum Septuaginta editionem correxit]]
+* [[Vulgata Clementina/In libros Salomonis praefatio|In libros Salomonis]]
+* [[Vulgata Clementina/In Ecclesiasticum praefatio|In Ecclesiasticum Jesu filii Sirach]]
+* [[Vulgata Clementina/In translationem Isaiae praefatio|Ad Paulam et Eustochium in translationem Isaiæ ex Hebraica veritate]]
+* [[Vulgata Clementina/In Jeremiam praefatio|In Jeremiam]]
+* [[Vulgata Clementina/In Ezechielem praefatio|In Ezechielem]]
+* [[Vulgata Clementina/In Danielem praefatio|In Danielem]]
+* [[Vulgata Clementina/In XII prophetas praefatio|In XII prophetas]]
+* [[Vulgata Clementina/Ad Damasum in evangelistas praefatio|Ad Damasum in evangelistas]]
+
+* [[Vulgata Clementina/Ex catalogo scriptorum Ecclesiasticorum|Hieronymi ex catalogo scriptorum Ecclesiasticorum]]
+
+===Apocryphi libri===
+* [[Vulgata Clementina/De apocryphis libris|De apocryphis libris extra seriem canonicorum librorum]]
+
+* [[Vulgata Clementina/Oratio Manasse|Oratio Manasse]]
+* [[Vulgata Clementina/Liber Tertius Esdrae|Liber Tertius Esdræ]]
+* [[Vulgata Clementina/Liber Quartus Esdrae|Liber Quartus Esdræ]]
+
+===Appendices===
+
+* [[Vulgata Clementina/Index testimoniorum|Index testimoniorum a Christo et Apostolis citatorum]]
+* [[Vulgata Clementina/Nominum interpretatio|Hebraicorum, Chaldæorum, Græcorumque nominum interpretatio]]
+* [[Vulgata Clementina/Index Biblicus|Index Biblicus]]
+
+{{finis}}
+[[Category:Vulgata|Clementina]]

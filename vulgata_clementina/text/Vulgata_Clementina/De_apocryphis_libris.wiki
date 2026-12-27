@@ -1,0 +1,12 @@
+{{titulus2
+|OperaeTitulus= Vulgata Clementina
+|OperaeWikiPagina= Vulgata Clementina
+|SubTitulus= De apocryphis libris <br>extra seriem canonicorum librorum}}
+{{Liber
+|Ante= Ex catalogo scriptorum Ecclesiasticorum
+|AnteNomen= Vulgata Clementina/Ex catalogo scriptorum Ecclesiasticorum
+|Post= Oratio Manasse
+|PostNomen= Vulgata Clementina/Oratio Manasse
+}}
+
+Oratio Manassæ, necnon libri duo, qui sub libri Tertii et Quarti Esdræ nomine circumferentur, hoc in loco, extra scilicet seriem Canonicorum Librorum, quos sancta Tridentina Synodus suscepit, et pro canonicis suscipiendos decrevit, sepositi sunt, ne prorsus interirent, quippe qui a nonnullis sanctis Patribus interdum citantur, et in aliquibus Bibliis Latinis tam manuscriptis quam impressis reperiuntur.
