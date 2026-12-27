@@ -1,0 +1,21 @@
+{
+ "index": "Liber:Ratio atque institutio studiorum SI 1616 bsb10569619.pdf",
+ "page_count": 216,
+ "verified": true,
+ "runs": [
+  {"from": 9, "to": 175, "start": 3},
+  {"from": 177, "to": 216, "start": "Index"}
+ ],
+ "labels": {
+  "1": "Titulus",
+  "2": "–",
+  "3": "Epistola",
+  "4": "Epistola",
+  "5": "1",
+  "6": "1v",
+  "7": "2",
+  "8": "2v",
+  "176": "–"
+ },
+ "notes": "Checked against the MDZ images (bsb10569619). Scan 1 = engraved title page (Titulus). Scan 2 = blank verso (mirror show-through only). Scans 3-4 = letter of the Secretary Bernardus de Angelis to the Superiors, Rome 2 Feb. 1616 (signatures A2, A3). Pages 1-2 carry their number on the recto only, so their versos (scans 6, 8) are 1v and 2v. Folio numbers read on scans 7, 9, 10, 11, 12, 13: 2, 3, 4, 5, 6, 7 -> scan = printed + 6 up to printed 169 (scan 175). Scan 176 = blank verso of the last text page (FINIS show-through). Scans 177-216 = the unnumbered INDEX, running head INDEX."
+}
