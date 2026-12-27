@@ -1,10 +1,18 @@
 {
- "index": "Liber:Ratio atque institutio studiorum SI 1616 bsb10569619.pdf",
+ "index": "Liber:Ratio_atque_institutio_studiorum_SI_1616.pdf",
  "page_count": 216,
  "verified": true,
  "runs": [
-  {"from": 9, "to": 175, "start": 3},
-  {"from": 177, "to": 216, "start": "Index"}
+  {
+   "from": 9,
+   "to": 175,
+   "start": 3
+  },
+  {
+   "from": 177,
+   "to": 216,
+   "start": "Index"
+  }
  ],
  "labels": {
   "1": "Titulus",

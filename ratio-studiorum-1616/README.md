@@ -19,7 +19,7 @@ transcription of it (checked 27 December 2026).
 
 | Path | What it is |
 | --- | --- |
-| `scan/Ratio_atque_institutio_studiorum_SI_1616_bsb10569619.pdf` | 216 scans of the Bayerische Staatsbibliothek copy, 1-bit, 300 dpi, with a tesseract Latin text layer; 12.9 MB. Upload name on Commons and Wikisource: `Ratio atque institutio studiorum SI 1616 bsb10569619.pdf` |
+| `Ratio_atque_institutio_studiorum_SI_1616.pdf` | 216 scans of the Bayerische Staatsbibliothek copy (bsb10569619), 1-bit, 300 dpi, with a tesseract Latin text layer; 12.9 MB. The name is the upload name on Commons; the `Liber:` page on Wikisource is `Liber:Ratio_atque_institutio_studiorum_SI_1616.pdf` |
 | `scan/fetch_mdz.py` | downloads the page images of an MDZ digitisation from its IIIF manifest |
 | `scan/build_pdf.py` | binarises the images and builds the PDF with the OCR text layer |
 | `camena/SJ_ratio_studiorum.xml` | the CAMENA TEI Lite text of the 1616 printing, byte for byte as in the mirror (ISO-8859-1) |
@@ -118,7 +118,7 @@ for f in /tmp/mdz/*.jpg; do
   tesseract "$f" "/tmp/hocr/$(basename "$f" .jpg)" -l lat --psm 6 hocr
 done
 # 3. PDF: 1-bit images + invisible text layer
-python3 scan/build_pdf.py /tmp/mdz /tmp/hocr scan/Ratio_atque_institutio_studiorum_SI_1616_bsb10569619.pdf
+python3 scan/build_pdf.py /tmp/mdz /tmp/hocr Ratio_atque_institutio_studiorum_SI_1616.pdf
 # 4. CAMENA text cut at the printed pages
 python3 ~/projects/wikisource-transcription-tools/wstools.py books camena fetch \
   camena/SJ_ratio_studiorum.xml -o camena/edition \
@@ -127,9 +127,10 @@ python3 ~/projects/wikisource-transcription-tools/wstools.py books camena fetch 
 
 ## Next steps of the pipeline
 
-1. Upload the PDF to Wikimedia Commons as `Ratio atque institutio studiorum SI
-   1616 bsb10569619.pdf` (PD-old-70 / PD-scan, source MDZ bsb10569619).
-2. Create `Liber:Ratio atque institutio studiorum SI 1616 bsb10569619.pdf` on
+1. Upload the PDF to Wikimedia Commons as
+   `Ratio_atque_institutio_studiorum_SI_1616.pdf` (PD-old-70 / PD-scan, source
+   MDZ bsb10569619).
+2. Create `Liber:Ratio_atque_institutio_studiorum_SI_1616.pdf` on
    la.wikisource with `book.conf` settings, then
    `wstools.py books pagelist -c book.conf --plan pagelist-plan.json --apply`.
 3. `wstools.py books camena align -c book.conf` — on these noisy scans the
