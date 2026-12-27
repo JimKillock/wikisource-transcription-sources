@@ -135,10 +135,11 @@ python3 ~/projects/wikisource-transcription-tools/wstools.py books camena fetch 
 3. `wstools.py books camena align -c book.conf` — on these noisy scans the
    offline matcher finds a median 57 % of each page's words (67 of 167 pages
    at 60 % or more, see Test log), so the other 100 pages go to the vision
-   model configured in `ws.conf` (`[defaults] camena = ollama:…` or
-   `openai:…`; the model must accept images). Scans 5–8 (pages 1, 1v, 2, 2v)
-   are aligned once the pagelist gives their labels: one CAMENA page covers
-   two scans there, and each scan is matched in its half of the page.
+   model named by `[camena] agent` in `book.conf` (`ollama:qwen4:latest`
+   here; it must accept images; `--agent` on the command line wins). Scans
+   5–8 (pages 1, 1v, 2, 2v) are aligned once the pagelist gives their labels:
+   one CAMENA page covers two scans there, and each scan is matched in its
+   half of the page.
 4. Proofread, `wstools.py books camena promote`, then `wstools.py books upload`.
 
 ## Test log (27 December 2026)
@@ -160,6 +161,12 @@ align changes of PRs #16 and #17).
   scan before (the 40-word margin that neighbouring page windows share, also
   expected); one "ends mid-sentence and the next scan has no draft" (page
   169, the last text page; scan 176 is blank).
+- Desktop run (20:33, `--agent ollama:qwen3-vl:32b`): the offline result is
+  identical to the line above, but `camena-evidence.json` has
+  `"requests": 0`, so no weak page reached the model. A failed request is
+  only logged (`! request n/25 failed: …`) and not counted, so the evidence
+  does not show why; the terminal log does. `[camena] agent` is now
+  `ollama:qwen4:latest`, which must be pulled locally (`ollama list`).
 - With the first matcher (PR #16 merged, no page windows) the same run
   reached the end of the edition at printed page 94 and the scans after it
   found few words: median coverage 0.06, 32 of 167 pages at 0.6 or more, 135
