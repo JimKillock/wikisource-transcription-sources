@@ -1,0 +1,13 @@
+{{c|'''REGVLAE PROFESSORIS Mediae classis Grammaticae.'''}}
+
+<!-- CAMENA note: Gradus. -->
+1 GRadus huius scholae est, totius quidem Grammaticae, minus tamen plena cognitio: explicat enim ab initio libri secun di vsque ad figuratam constructionem, facillimis solum adiunctis appendicibus; seu iuxta Romanam methodum, a communi verborum constructione vsque ad figuratam, additis facilioribus appendicibus.
+
+Ex Graecis ad hanc scholam pertinent nomina contracta, verba circumflexa, verba in Mi, et faciliores formationes.
+
+Ad praelectiones vero non nisi Familiares Ciceronis Epistolae, et facillima quaeque Ouidij carmina: et secundo semestri, si Praefectus censeat, graecus Catechismus, aut Cebetis tabula.
+
+<!-- CAMENA note: Diuisio tem poris. -->
+2 Diuisio temporis haec erit.
+
+Prima hora matutina memoriter recitetur M. Tullius, et grammatica apud Decuriones; scripta a Decurionibus collecta Praeceptor corrigat,

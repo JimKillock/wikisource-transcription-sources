@@ -1,0 +1,16 @@
+{{titulus
+|Scriptor=Societas Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|Annus=1616
+|Editio=Romae, In Collegio Romano eiusdem Societatis
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=|AnteNomen=|Post=Titulus|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Titulus}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" include=1 />
+{{c|{{bar|3}}}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=2 to=4 />
+{{Liber|Ante=|AnteNomen=|Post=Titulus|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Titulus}}
+{{notae}}
+</div>

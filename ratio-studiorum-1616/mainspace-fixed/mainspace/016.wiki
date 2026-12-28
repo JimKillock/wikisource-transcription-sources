@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Praemia
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Ad examen|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Scribendi ad examen leges|Post=Classium inferiorum|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae communes professoribus classium inferiorum}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=100 to=103 />
+{{Liber|Ante=Ad examen|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Scribendi ad examen leges|Post=Classium inferiorum|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae communes professoribus classium inferiorum}}
+{{notae}}
+</div>

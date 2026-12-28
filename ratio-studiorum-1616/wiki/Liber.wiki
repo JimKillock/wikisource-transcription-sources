@@ -1,0 +1,30 @@
+{{:MediaWiki:Proofreadpage_index_template
+|Title=[[Ratio atque institutio studiorum Societatis Iesu]]
+|Language=la
+|Volume=
+|Author=Societatis Iesu
+|Translator=
+|Editor=
+|Illustrator=
+|Publisher=
+|Address=
+|Year=1616
+|Source=
+|Image=1
+|Progress=X
+|Pages=<pagelist
+1=Titulus
+2=–
+3to4=Epistola
+5=1
+6=1v
+7=2
+8=2v
+9=3
+176=–
+177to216=Index
+/>
+|Remarks=
+|Header=
+|Footer=
+}}

@@ -1,0 +1,17 @@
+--- scans/0065.wiki
++++ scan-edits/0065.wiki
+@@ -1,4 +1,4 @@
+-<noinclude><pagequality level="1" user="" /></noinclude>{{marginalia dextra|art. 6.}}
++<noinclude><pagequality level="1" user="" /></noinclude><section begin="capitulum011" />{{marginalia dextra|art. 6.}}
+ Disputetur hic, an Fides sit vnus habitus, non tamen, an sit simplex qualitas.
+ 
+ {{marginalia dextra|q. 5. ar. 1.}}
+@@ -22,7 +22,7 @@
+ {{marginalia dextra|quaest. 61.}}
+ In materia de merito, non hic disputetur Vtrum retributio meritorum apud Deum sit secundum iustitiam commutatiuam, an distributiuam.
+ 
+-{{c|'''EX TERTIA PARTE.'''}}
++<section end="capitulum011" /><section begin="capitulum012" />{{c|'''EX TERTIA PARTE.'''}}
+ 
+ {{marginalia dextra|q. 1. art. 1.}}
+-NEc de potentia obedientiali videtur hic agendum, nisi obiter, cum pertineat ad primam partem in quaest. de Omnipotentia Dei: nec de Incarnationis possibilitate: de qua tamen<noinclude></noinclude>+NEc de potentia obedientiali videtur hic agendum, nisi obiter, cum pertineat ad primam partem in quaest. de Omnipotentia Dei: nec de Incarnationis possibilitate: de qua tamen<section end="capitulum012" /><noinclude></noinclude>

@@ -1,0 +1,10 @@
+{{c|'''LEGES PRAEMIORVM.'''}}
+
+<!-- CAMENA note: Praemiorum numerus. -->
+1 RHetoricae octo praemia proponentur, duo solutae orationis latinae, duo carminis; duo solutae orationis graecae, totidem graeci carminis. Sex item, sed eodem plane ordine in Hu manitate, et in prima classe Grammaticae, relicto scilicet graeco carmine, cuius infra Rhetoricam fere non est vsus. Quatuor deinceps in omnibus alijs inferioribus, relicto etiam latino carmine. Vnus praeterea, aut alter in singulis classibus, qui optime omnium Christianam doctrinam recitauerit, praemio donetur. Poterunt tamen vbi ingens, aut paruus est numerus discipulorum, plura vel pauciora dari, dummodo potior semper solutae orationis latinae ratio habeatur.
+
+<!-- CAMENA note: Scriptionum dies. -->
+2 Scribendi certamen in distinctos dies diuidatur, ita vt alius dies orationi latinae, alius scribendis versibus, alij item duo dies graecae orationi, ac versibus tribuantur.
+
+<!-- CAMENA note: Constitutae horae. -->
+3 Omnes, in suam quisque scholam diebus, et horis ad scribendum constitutis, conueniant.

@@ -1,0 +1,14 @@
+quorum exemplo, et consuetudine in literarum studio, virtutumque proficiant.
+
+<!-- CAMENA note: A quibus libris abstinendum. -->
+12 <!-- CAMENA note: p. 4. c. 5. E. et c. 14. §. 2 --> A libris perniciosis, et inutilibus legendis prorsus abstineant.
+
+13 Neque ad publica spectacula, Comoedias, <!-- CAMENA note: Spectacula, et scenas vi tent. --> ludos, neque ad supplicia reorum, nisi forte haereticorum, eant; neque personam vllam in externorum scenis agant, nisi data prius a Magistris, vel a Praefecto gymnasij potestate.
+
+<!-- CAMENA note: Pietas. -->
+14 Syncerum animum, purumq. conseruare, ac diuinis legibus summa diligentia obtemperare nitantur: Deo vero, ac Sanctissimae Virgini Deiparae, ceterisque Sanctis persaepe, atque ex animo se commendent: Angelorum opem assidue, praecipue vero Angeli Custodis implorent. Modestiam tum alibi semper, tum in templo, atque in schola potissimum seruent.
+
+<!-- CAMENA note: Vitae exemplum. -->
+15 In rebus denique, atq. actionibus omnibus ita se gerant, vt facile quiuis intelligat, eos non minus virtutum, vitaeq. integritatis esse, quam literarum, doctrinaeque studiosos.
+
+{{c

@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Sacra Scriptura
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Superiores facultates|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae communes omnibus professoribus superiorum facultatum|Post=Hebraea lingua|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Linguae Hebraeae}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=43 to=46 />
+{{Liber|Ante=Superiores facultates|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae communes omnibus professoribus superiorum facultatum|Post=Hebraea lingua|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Linguae Hebraeae}}
+{{notae}}
+</div>

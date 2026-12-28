@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Ad examen
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Studiorum inferiorum|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Praefecti Studiorum inferiorum|Post=Praemia|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Leges praemiorum}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=98 to=99 />
+{{Liber|Ante=Studiorum inferiorum|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Praefecti Studiorum inferiorum|Post=Praemia|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Leges praemiorum}}
+{{notae}}
+</div>

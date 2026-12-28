@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=III
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=II-II|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Ex Secunda Secundae|Post=Sacramenta in genere|PostNomen=Ratio atque institutio studiorum Societatis Iesu/De Sacramentis in genere}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=65 to=68 fromsection=capitulum012 tosection=capitulum012 />
+{{Liber|Ante=II-II|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Ex Secunda Secundae|Post=Sacramenta in genere|PostNomen=Ratio atque institutio studiorum Societatis Iesu/De Sacramentis in genere}}
+{{notae}}
+</div>

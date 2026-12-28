@@ -1,0 +1,15 @@
+{{c|'''REGVLAE PROFESSORIS Philosophiae Moralis.'''}}
+
+<!-- CAMENA note: Officium. -->
+1 INtelligat sui instituti nequaquam esse ad Theologicas quaestiones digredi, sed progrediendo in textu breuiter, docte, et grauiter praecipua capita scientiae moralis, quae in decem libris Ethicorum <!-- CAMENA note: p. 4. c. 14. §. 3. --> Aristotelis habentur, explicare.
+
+<!-- CAMENA note: Tempus hu ius lectionis. -->
+2 Vbi ab ipsomet philosophici cursus professore Ethica praelegi non solent, exponat, qui Ethica tradit, metaphysicis grauiores huius scientiae quaestiones; idque per tres quadrantes quotidie, aut semihoram.
+
+<!-- CAMENA note: Repetitio. -->
+3 Ethicae repetitiones saltem decimo quinto quoque die habeantur, quo tempore Rector statuerit: etiam si ob eam causam vna esset metaphysica repetitio praetermittenda.
+
+<!-- CAMENA note: Conclusiones. -->
+4 Cum Metaphysicae auditores, vel domi priuatas, vel in schola menstruas habent disputationes; propositionem aliquam Ethicam conclusionibus semper adiungant, aduersus quam per quadrantem metaphysicus disputet, qui argumentatur.
+
+{{c

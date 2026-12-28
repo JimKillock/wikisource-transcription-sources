@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Philosophia
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Casus conscientiae|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Casuum conscientiae|Post=Philosophia moralis|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Philosophiae Moralis}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=74 to=80 />
+{{Liber|Ante=Casus conscientiae|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Casuum conscientiae|Post=Philosophia moralis|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Philosophiae Moralis}}
+{{notae}}
+</div>

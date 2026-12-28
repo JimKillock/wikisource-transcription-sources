@@ -1,0 +1,14 @@
+pro scholae gradu, modo hanc, modo illam imperet. Nulla enim re magis adolescentium industria, quam satietate languescit.
+
+<!-- CAMENA note: Repetitio. -->
+25 Repetitio praelectionis tum hesternae, tum praesentis eodem se habeat modo; fiatque vel ab vno tota, vel potius a pluribus per partes, vt omnes exerceantur: repetantur autem praecipua, et vtilissima, primum fere a prouectioribus, deinde etiam ab alijs; idque vel continenti oratione, vel ad singulas Magistri interrogationes interrupta, aemulo inter repetendum corrigente, si alter erret, vel, si cunctetur, anteuertente.
+
+<!-- CAMENA note: Repetitio die Sabbathi. -->
+26 Die Sabbathi omnia, quae per hebdomadam praelecta sunt, recolantur. Quod si qui interdum profiteantur de ijs omnibus, vel de toto libro se responsuros, ex ijs aliquot delectos reliqui binis, ternisue lacessant interrogationibus non sine praemio.
+
+<!-- CAMENA note: Praelectio. -->
+27 In praelectionibus veteres solum auctores, nullo modo recentiores explicentur: multum autem proderit, si Magister non tumultuario, ac subito dicat, sed quae domi cogitate scripserit; totumque librum, vel orationem, quam prae manibus habet, ante perlegerit: forma autur praelectionis haec ferme erit.
+
+Primum totam continenter pronunciet, nisi aliquando in Rhetorica, et Humanitate longior esse debeat.
+
+Secundo breuissime argumentum exponat,

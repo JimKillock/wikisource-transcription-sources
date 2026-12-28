@@ -1,0 +1,9 @@
+tempore poterunt in sua classe defendere theses aliquas die sabbathi.
+
+<!-- CAMENA note: Disputariones solemnes. -->
+19 Vbi non est nisi vnus philosophiae magister, ter, aut quater in anno instituat solemniores aliquas disputationes festo, aliove feriato die; idque eo splendore, atque apparatu inuitatis etiam religiosis, alijsque doctoribus ad argumentandum, vt ex ea re studijs nostris non infructuosus aliquis feruor accedat.
+
+<!-- CAMENA note: Formae ratio in disputando. -->
+20 Sic ab ipso Logicae initio iuuenes instituantur, nihil vt eos magis pudeat in disputando, quam a formae ratione deflexisse: nihil ab illis seuerius exigat praeceptor, quam disputandi leges, ac statas vices. Itaque qui respondet, repetat primum totam argumentationem, nihil ad singulas propositiones respondendo; tum iterum propositiones, addatque Nego, vel Concedo maiorem, minorem, consequentiam; interdum etiam distinguat; raro autem vel declarationes, vel rationes praesertim inuitis obtrudat.
+
+{{c

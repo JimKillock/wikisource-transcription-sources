@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Grammatica media
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Grammatica suprema|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Supremae Classis Grammaticae|Post=Grammatica infima|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris infimae Classis Grammaticae}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=140 to=144 />
+{{Liber|Ante=Grammatica suprema|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Supremae Classis Grammaticae|Post=Grammatica infima|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris infimae Classis Grammaticae}}
+{{notae}}
+</div>

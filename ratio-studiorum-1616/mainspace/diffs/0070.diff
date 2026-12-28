@@ -1,0 +1,22 @@
+--- scans/0070.wiki
++++ scan-edits/0070.wiki
+@@ -1,4 +1,4 @@
+-<noinclude><pagequality level="1" user="" /></noinclude>sicut oportet, indigeat Dei auxilio gratuito, pertinent ad 1. 2. de iustificatione. Illic etiam agendum est, non hic de ordine inter dispositionem, et infusionem gratiae.
++<noinclude><pagequality level="1" user="" /></noinclude><section begin="capitulum016" />sicut oportet, indigeat Dei auxilio gratuito, pertinent ad 1. 2. de iustificatione. Illic etiam agendum est, non hic de ordine inter dispositionem, et infusionem gratiae.
+ 
+ An in peccatore post peccatum transactum aliquid aliud remaneat praeter obligationem ad poenam, supponatur ex prima secundae in materia de peccato.
+ 
+@@ -8,7 +8,7 @@
+ 
+ Multa etiam, quae ad casus conscientiae spectant, relinqui possunt, vt superius annotatum est.
+ 
+-{{c|'''DE MATRIMONIO.'''}}
++<section end="capitulum016" /><section begin="capitulum017" />{{c|'''DE MATRIMONIO.'''}}
+ 
+ OMittendum videtur, quod a quibusdam hic tractatur, an virginitas sit virtus, et qualis virtus.
+ 
+@@ -16,4 +16,4 @@
+ 
+ De substantia voti tam simplicis, quam solemnis tractandum potius videtur in 2. 2. quam hic.
+ 
+-{{c<noinclude></noinclude>+{{c<section end="capitulum017" /><noinclude></noinclude>

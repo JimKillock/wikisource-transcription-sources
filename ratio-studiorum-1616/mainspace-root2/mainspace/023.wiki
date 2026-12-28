@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Scholastici
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Grammatica infima|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris infimae Classis Grammaticae|Post=Bidellus|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae adiutoris magistri siue Bidelli}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=150 to=155 />
+{{Liber|Ante=Grammatica infima|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris infimae Classis Grammaticae|Post=Bidellus|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae adiutoris magistri siue Bidelli}}
+{{notae}}
+</div>

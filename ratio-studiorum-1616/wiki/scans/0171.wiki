@@ -1,0 +1,10 @@
+{{c|'''REGVLAE ACADEMIAE Rhetorum, et Humanistarum.'''}}
+
+<!-- CAMENA note: Academiae dies. -->
+1 DIebus Dominicis, vel vbi commodius erit, die vacationis, conuenient loco a Rectore Collegij designato.
+
+<!-- CAMENA note: Quae exerci tationes Mo deratori habendae. -->
+2 Exercitationes huius Academiae hae fere erunt; Moderator, pro vt opportunum iudicauerit, nunc lectiones, seu quaestiones habebit de selecta aliqua materia, vel auctore; nunc praecepta aliqua dicendi magis recondita ex Aristotele, Cicerone, alijsue Rhetoribus tradet; nunc aliquem auctorem percurret, et ab Academicis exiget; nunc ijsdem problemata soluenda proponet, et alia huiusmodi.
+
+<!-- CAMENA note: Quae academici. -->
+3 Saepe etiam his omissis Academici ipsi nunc orationes, nunc carmina, nunc declamationes habeant, vel memoriter, vel ex tempore; nunc inuicem accusationes, et defensiones ipso probante instituant; nunc lectiones habeant duobus minimum aduersus lectorem

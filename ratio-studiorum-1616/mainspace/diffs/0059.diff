@@ -1,0 +1,17 @@
+--- scans/0059.wiki
++++ scan-edits/0059.wiki
+@@ -1,7 +1,7 @@
+-<noinclude><pagequality level="1" user="" /></noinclude>{{marginalia dextra|quaest. 53.}}
++<noinclude><pagequality level="1" user="" /></noinclude><section begin="capitulum009" />{{marginalia dextra|quaest. 53.}}
+ An motus Angelorum possit fieri in instanti supponit multa philosophica, quae hic non tractentur. Id quod etiam seruetur in ijs, quae disputantur, q. 54. art. 1. et 3.
+ 
+-{{c|'''EX PRIMA SECVNDAE.'''}}
++<section end="capitulum009" /><section begin="capitulum010" />{{c|'''EX PRIMA SECVNDAE.'''}}
+ 
+ {{marginalia dextra|q. 1. ar. 1.}}
+ HIc nihil, aut breuissime disserendum est de deliberata voluntate, de consensu perfecto, et imperfecto, et quid sit hominem esse dominum suarum actionum: haec enim locum suum habent inferius. Item nihil hic dicatur de causalitate finis, est enim quaestio physica.
+@@ -27,4 +27,4 @@
+ An habitus sit melior suo actu, non videtur hic explicandum, cum sit quaestio philosophica, et inferius habeat suum locum.
+ 
+ {{marginalia dextra|art. 3.}}
+-De perfectione sensuum in corpore glorioso,<noinclude></noinclude>+De perfectione sensuum in corpore glorioso,<section end="capitulum010" /><noinclude></noinclude>

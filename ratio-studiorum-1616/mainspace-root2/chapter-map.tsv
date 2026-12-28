@@ -1,0 +1,32 @@
+section	title	subtitle	start_scan	start_anchor	end_scan	end_anchor	verified
+capitulum001	Ratio atque institutio studiorum Societatis Iesu/Titulus	Titulus	5		5	"""{{c|'''REGVLAE PROVINCIALIS.'''}}"""	yes
+capitulum002	Ratio atque institutio studiorum Societatis Iesu/Regulae Provincialis	Provincialis	5	"""{{c|'''REGVLAE PROVINCIALIS.'''}}"""	22		yes
+capitulum003	Ratio atque institutio studiorum Societatis Iesu/Regulae Rectoris	Rectoris	23		28		yes
+capitulum004	Ratio atque institutio studiorum Societatis Iesu/Regulae Praefecti Studiorum	Praefecti studiorum	29		36		yes
+capitulum005	Ratio atque institutio studiorum Societatis Iesu/Regulae communes omnibus professoribus superiorum facultatum	Superiores facultates	37		42		yes
+capitulum006	Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Sacrae Scripturae	Sacra Scriptura	43		46		yes
+capitulum007	Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Linguae Hebraeae	Hebraea lingua	47		47		yes
+capitulum008	Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Scholasticae Theologiae	Scholastica Theologia	48		53		yes
+capitulum009	Ratio atque institutio studiorum Societatis Iesu/Catalogus quaestionum	Quaestiones ex S. Thoma	54		70		yes
+capitulum010	Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Casuum conscientiae	Casus conscientiae	71		73		yes
+capitulum011	Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Philosophiae	Philosophia	74		80		yes
+capitulum012	Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Philosophiae Moralis	Philosophia moralis	81		81		yes
+capitulum013	Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Mathematicae	Mathematicae	82		82		yes
+capitulum014	Ratio atque institutio studiorum Societatis Iesu/Regulae Praefecti Studiorum inferiorum	Studiorum inferiorum	83		97		yes
+capitulum015	Ratio atque institutio studiorum Societatis Iesu/Scribendi ad examen leges	Ad examen	98		99		yes
+capitulum016	Ratio atque institutio studiorum Societatis Iesu/Leges praemiorum	Praemia	100		103		yes
+capitulum017	Ratio atque institutio studiorum Societatis Iesu/Regulae communes professoribus classium inferiorum	Classium inferiorum	104		117		yes
+capitulum018	Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Rhetoricae	Rhetorica	118		127		yes
+capitulum019	Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Humanitatis	Humanitas	128		134		yes
+capitulum020	Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Supremae Classis Grammaticae	Grammatica suprema	135		139		yes
+capitulum021	Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Mediae classis Grammaticae	Grammatica media	140		144		yes
+capitulum022	Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris infimae Classis Grammaticae	Grammatica infima	145		149		yes
+capitulum023	Ratio atque institutio studiorum Societatis Iesu/Regulae Scholasticorum Nostrae Societatis	Scholastici	150		155		yes
+capitulum024	Ratio atque institutio studiorum Societatis Iesu/Regulae adiutoris magistri siue Bidelli	Bidellus	156		157		yes
+capitulum025	Ratio atque institutio studiorum Societatis Iesu/Regulae externorum auditorum Societatis	Auditores externi	158		160		yes
+capitulum026	Ratio atque institutio studiorum Societatis Iesu/Regulae Academiae	Academia	161		164		yes
+capitulum027	Ratio atque institutio studiorum Societatis Iesu/Regulae Praefecti Academiae	Praefectus Academiae	165		165		yes
+capitulum028	Ratio atque institutio studiorum Societatis Iesu/Regulae Academiae Theologorum et Philosophorum	Academia Theologorum	166		168		yes
+capitulum029	Ratio atque institutio studiorum Societatis Iesu/Regulae Praefecti Academiae Theologorum et Philosophorum	Praefectus Academiae Theologorum	169		170		yes
+capitulum030	Ratio atque institutio studiorum Societatis Iesu/Regulae Academiae Rhetorum et Humanistarum	Academia Rhetorum	171		173		yes
+capitulum031	Ratio atque institutio studiorum Societatis Iesu/Regulae Academiae Grammaticorum	Academia Grammaticorum	174		175		yes

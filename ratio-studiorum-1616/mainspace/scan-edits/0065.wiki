@@ -1,0 +1,28 @@
+<noinclude><pagequality level="1" user="" /></noinclude><section begin="capitulum011" />{{marginalia dextra|art. 6.}}
+Disputetur hic, an Fides sit vnus habitus, non tamen, an sit simplex qualitas.
+
+{{marginalia dextra|q. 5. ar. 1.}}
+Nihil de fide Angelorum in genere, de hac enim in materia de Angelis; sed hic tantum, an fuerit fides in primo Angelo, si erat ei euidens Dum esse, qui loquebatur, et reuelabat ei mysteria.
+
+{{marginalia dextra|quaest. 6.}}
+Non nisi breuissime, quia difficultas in materia de gratia tractatur.
+
+{{marginalia dextra|q. 10. ar. 2.}}
+Quaestio de Baptizandis pueris infidelium reseruetur in materiam de Baptismo.
+
+{{marginalia dextra|quaest. 12.}}
+Hic non fiant longi tractatus de potestate Ecclesiastica, et ciuili.
+
+{{marginalia dextra|q. 23. art. 2.}}
+Materia huius articuli non hic discutienda, sed in quaestionibus de Gratia: vbi etiam de distinctione Caritatis, et Gratiae: sed An Caritas sit virtus specialis, hic in art. 4.
+
+{{marginalia dextra|quaest. 26.}}
+Nihil hic de contritione, sed tantum, an Deus sit summe diligendus intensiue, seu solum aestimatiue; quod in materia de poenitentia non repetatur.
+
+{{marginalia dextra|quaest. 61.}}
+In materia de merito, non hic disputetur Vtrum retributio meritorum apud Deum sit secundum iustitiam commutatiuam, an distributiuam.
+
+<section end="capitulum011" /><section begin="capitulum012" />{{c|'''EX TERTIA PARTE.'''}}
+
+{{marginalia dextra|q. 1. art. 1.}}
+NEc de potentia obedientiali videtur hic agendum, nisi obiter, cum pertineat ad primam partem in quaest. de Omnipotentia Dei: nec de Incarnationis possibilitate: de qua tamen<section end="capitulum012" /><noinclude></noinclude>

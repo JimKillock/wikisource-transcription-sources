@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=De Baptismo
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Sacramenta in genere|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/De Sacramentis in genere|Post=De Eucharistia|PostNomen=Ratio atque institutio studiorum Societatis Iesu/De Eucharistia}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=69 to=69 onlysection=capitulum014 />
+{{Liber|Ante=Sacramenta in genere|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/De Sacramentis in genere|Post=De Eucharistia|PostNomen=Ratio atque institutio studiorum Societatis Iesu/De Eucharistia}}
+{{notae}}
+</div>

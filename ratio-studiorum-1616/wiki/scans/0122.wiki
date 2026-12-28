@@ -1,0 +1,8 @@
+<!-- CAMENA note: Auctores. -->
+interpretandi teneri possit. De primo satis dictum est regula prima: vnus enim Cicero ad orationes, ad praecepta praeter Ciceronem Aristoteles adhibendus est. Oratio nunquam praetermittenda, praeceptorum etiam explicatio to to fere anno continuanda esset: Ingens enim est vis oratoriorum praeceptorum: huius tamen loco, vbi mos ferat, inclinante iam anno, alicuius auctoris vsus, qui maiorem eruditionem, aut varietatem contineat, non interdicitur. Poetae vero aliqua praelectio poterit interdum aestiuo tempore vel praeceptorum, vel orationis praelectionibus interponi.
+
+<!-- CAMENA note: Praeceptorum interpretatio. -->
+7 Quod autem ad interpretandi rationem at tinet, si explicentur pracepta. Primo praecepti sensus aperiendus, interpretum collatis sententijs, si obscurior sit, nec inter eos conueniat. Secundo alij Rhetores, qui idem praecipiant, vel idem auctor, si alibi idem praecipit, afferendus. Tertio ipsius praecepti ratio aliqua excogitanda. Quarto Oratorum, ac poetarum loci aliquot similes, maxime illustres, in quibus eo praecepto vsi sint, adducendi. Quinto si quid ex varia eru ditione, et historia ad rem facit, addendum. Ad extremum, quo modo ad res nostras accommdari possit, indicandum; idque quanto maximo fieri potest delectu, ornatuque verborum.
+
+<!-- CAMENA note: Oratoris interpretatio. -->
+8 Si vero explicetur oratio, vel poema. Primo exponenda sententia, si obscura sit, et variae interpretationes dijudicandae. Secundo tota

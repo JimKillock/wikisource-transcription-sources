@@ -1,0 +1,13 @@
+tamen indicent auctorem aliquem, ex quo cetera promere possit, qui velit.
+
+<!-- CAMENA note: A Philosophicis. -->
+§. 3. In tertio genere sunt philosophicae res, quas haud quaquam ex instituto tractent, nec tam disputent, quam vel ab alijs, vel a se explicatas indicent.
+
+<!-- CAMENA note: A casibus conscientiae. -->
+§. 4 Ad quartum genus pertinent conscientiae casus. In quo generalibus quibusdam rerum moralium principijs, de quibus disputari Theo logico more solet, contenti subtiliorem illam ac minutiorem praetereant casuum explicationem.
+
+<!-- CAMENA note: Eadem non iteranda. -->
+10 Si quando S. Thomas eandem difficultatem in plures distrahit articulos, praesertim diuersarum quaestionum; ne idem duobus repetatur locis, poterunt vel in vnam disputationem, vel etiam, si res ipsa longiorem non exigat explicationem, in compendium articulos illos redigere, vt distincte dicetur in Catalogo quaestionum, hisce regulis adiuncto, modo nihil praetereant, quod in articulis singulis obseruatione dignum sit.
+
+<!-- CAMENA note: Art. S. Th. quomodo explicandi. -->
+11 Faciles percurrant articulos. Itaque praelecto titulo, mox vel indicent breuiter conclusionem S. Thomae, vel dicant, S. Thomas respondet negando, vel affirmando. In difficilioribus vero progrediantur hoc fere modo, atque ordine. Explicetur primum articuli titulus, si quid habet obscuritatis: tum exponatur distinctio, si qua est, ex cuius membris Conclusiones nascuntur: mox Conclusio primaria S. Thomae,

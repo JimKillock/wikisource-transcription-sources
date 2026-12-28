@@ -1,0 +1,13 @@
+quaestionum, quae ad Metaphysicum pertinent.
+
+<!-- CAMENA note: Textus Aristotelis maximi faciendus. -->
+12 Summopere conetur Aristotelicum textum bene interpretari, in eoque nihil minus operae, quam in quaestionibus collocet. Auditoribus etiam persuadeat mutilam valde, ac mancam futuram philosophiam eorum, quibus id studij in pretio non sit.
+
+<!-- CAMENA note: Qui maxime textus, et quo modo interpretandi. -->
+13 Quoties incidit in textus aliquos admodum celebres, et iactari sepe solitos in disputationibus, eos accurate perpendat, illustrioribus aliquot interpretationibus inter se collatis, vt, quae quibus anteferenda sit, ex antecedentibus, et consequentibus possit intelligi, vel ex igraeci sermonis, vel ex aliorum locorum obseruatione, vel ex insigniorum interpretum auctoritate, vel denique ex momentis rationum. Tum demum veniatur ad dubitatiunculas quasdam non nimium exquirendas quidem, sed, si cuius momenti sint, non omittendas.
+
+<!-- CAMENA note: Quaestionum delectus, et ordo. -->
+14 Magnum etiam quaestionum delectum ha beat: et eae quidem, quae non ex ipsa Aristoteli disputatione nascuntur, sed ex occasione cuiuspiam axiomatis, quod is obiter inter disputandum vsurpat, si alijs in libris proprium locum habent, eo reijciantur; sin minus, continuo post textum ipsum, in quo se obtulerint, explicentur.
+
+<!-- CAMENA note: Quaestiones textui interserendae. -->
+15 Quaestiones vero, quae per se ad materiam de qua disputat Aristoteles, pertinent, ne tractem tur ante explicatos textus omnes ad propositam rei summam pertinentes; siquidem plures textus

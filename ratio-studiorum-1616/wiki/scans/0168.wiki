@@ -1,0 +1,15 @@
+priusquam habeantur, ostendi, ac probari.
+
+<!-- CAMENA note: Actus. -->
+8 Solemniores actus ipse Academiae Rector, nisi quid obstet, aut alius a Praefecto delectus interdum habere poterit, Natalis videlicet, Paschatis, Pentecostes, aut alio opportuno tempore: quibus actibus certam aliquam Theologiae, aut Philosophiae materiam aliquibus conclusionibus comprehensam defendet, magistro praesidente.
+
+<!-- CAMENA note: Actuum celebritas. -->
+9 Hi actus, vt cum aliquo apparatu fiant, curandum: adhibeatur autem a defendente praefatio aliqua, et epilogus, quae prius sint, vt cetera quae publice recitantur, a generali studiorum Praefecto recognita, et approbata. Externi etiam ad argumentandum, alijque poterunt ad audiendum, quo disputatio celebrior sit, inuitari.
+
+<!-- CAMENA note: Introductio -->
+10 Vno circiter ante studiorum renouationem mense, si Rectori videatur, per quindecim minimum dies ijs, qui philosophiam audituri sunt, introductio, vel Summa ab aliquo ex nostris, quem Rector, vel forte ex Academicis, quem Praefectus statuerit, explicetur.
+
+<!-- CAMENA note: Conclusiones recogno scendae. -->
+11 Conclusiones omnes tam solemniorum actuum, quam etiam hebdomadariae priusquam defendantur, aut affigantur, erunt et a Praefecto Academiae, et a proprio defendentis magistro recognoscendae.
+
+{{c

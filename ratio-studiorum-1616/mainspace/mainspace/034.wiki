@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Academia
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Auditores externi|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae externorum auditorum Societatis|Post=Praefectus Academiae|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Praefecti Academiae}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=161 to=164 />
+{{Liber|Ante=Auditores externi|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae externorum auditorum Societatis|Post=Praefectus Academiae|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Praefecti Academiae}}
+{{notae}}
+</div>

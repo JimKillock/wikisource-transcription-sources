@@ -1,0 +1,53 @@
+--- examples/0219.wiki
++++ mainspace/000.wiki
+@@ -1,16 +1,45 @@
+ {{titulus
+-|Scriptor=Societas Iesu
++|Scriptor=Societatis Iesu
+ |OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+ |OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+ |Annus=1616
+-|Editio=Romae, In Collegio Romano eiusdem Societatis
+ |Liber=Ratio atque institutio studiorum SI 1616.pdf
+ }}
+ <div class="text">
+ {{Liber|Ante=|AnteNomen=|Post=Titulus|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Titulus}}
+-<pages index="Ratio atque institutio studiorum SI 1616.pdf" include=1 />
+-{{c|{{bar|3}}}}
+-<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=2 to=4 />
++<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=1 to=4 />
++
++* [[Ratio atque institutio studiorum Societatis Iesu/Titulus|Titulus]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Provincialis|Provincialis]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Rectoris|Rectoris]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Praefecti Studiorum|Praefecti studiorum]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae communes omnibus professoribus superiorum facultatum|Superiores facultates]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Sacrae Scripturae|Sacra Scriptura]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Linguae Hebraeae|Hebraea lingua]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Scholasticae Theologiae|Scholastica Theologia]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Catalogus quaestionum|Quaestiones ex S. Thoma]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Casuum conscientiae|Casus conscientiae]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Philosophiae|Philosophia]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Philosophiae Moralis|Philosophia moralis]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Mathematicae|Mathematicae]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Praefecti Studiorum inferiorum|Studiorum inferiorum]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Scribendi ad examen leges|Ad examen]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Leges praemiorum|Praemia]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae communes professoribus classium inferiorum|Classium inferiorum]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Rhetoricae|Rhetorica]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Humanitatis|Humanitas]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Supremae Classis Grammaticae|Grammatica suprema]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Mediae classis Grammaticae|Grammatica media]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris infimae Classis Grammaticae|Grammatica infima]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Scholasticorum Nostrae Societatis|Scholastici]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae adiutoris magistri siue Bidelli|Bidellus]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae externorum auditorum Societatis|Auditores externi]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Academiae|Academia]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Praefecti Academiae|Praefectus Academiae]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Academiae Theologorum et Philosophorum|Academia Theologorum]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Praefecti Academiae Theologorum et Philosophorum|Praefectus Academiae Theologorum]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Academiae Rhetorum et Humanistarum|Academia Rhetorum]]
++* [[Ratio atque institutio studiorum Societatis Iesu/Regulae Academiae Grammaticorum|Academia Grammaticorum]]
+ {{Liber|Ante=|AnteNomen=|Post=Titulus|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Titulus}}
+ {{notae}}
+-</div>+</div>

@@ -1,0 +1,12 @@
+{{c|'''REGVLAE PROFESSORIS Mathematicae.'''}}
+
+<!-- CAMENA note: Qui auctores quo tem pore quibus explicandi. -->
+1 PHysicae auditoribus explicet in schola tribus circiter horae quadrantibus Euclidis elementa: in quibus postquam per <!-- CAMENA note: a p. 4. c. 12. C. --> duos menses aliquantisper versati fuerint, aliquid Geographiae, vel Sphaerae, vel eorum, quae libenter audiri solent, adiungat: idque cum Euclide, vel eodem die, vel alternis diebus.
+
+<!-- CAMENA note: Problema. -->
+2 Singulis, aut alternis saltem mensibus ab aliquo auditorum magno philosophorum, Theologorumque conuentu illustre problema mathematicum enodandum curet: posteaque, si videbitur, argumentandum.
+
+<!-- CAMENA note: Repetitio. -->
+3 Semel in mense, idque fere die sabbathi, praelectionis loco praecipua quaeque per eum mensem explicata publice repetantur.
+
+{{c

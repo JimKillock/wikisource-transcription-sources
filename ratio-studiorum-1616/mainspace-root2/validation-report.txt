@@ -1,0 +1,4 @@
+Offline checks passed: 31 chapters, 0 edited scans, 4 root scans, 41 excluded scans.
+Exact anchor uniqueness, contiguous chapter ranges, scan coverage, title page on the root, unchanged text round trip and wrapper preservation checked.
+The root page links every chapter in its table of contents (31 links).
+Editorial verification supplied by plan; live rendering, local template behavior and markup nesting not independently verified. Review diffs before publishing.

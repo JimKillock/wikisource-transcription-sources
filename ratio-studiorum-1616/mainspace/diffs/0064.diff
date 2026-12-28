@@ -1,0 +1,17 @@
+--- scans/0064.wiki
++++ scan-edits/0064.wiki
+@@ -1,4 +1,4 @@
+-<noinclude><pagequality level="1" user="" /></noinclude>{{marginalia dextra|q. 112. ar. 1.}}
++<noinclude><pagequality level="1" user="" /></noinclude><section begin="capitulum010" />{{marginalia dextra|q. 112. ar. 1.}}
+ Nihil hic dicatur de causalitate Sacramentorum circa gratiam.
+ 
+ {{marginalia dextra|art. 2.}}
+@@ -22,7 +22,7 @@
+ {{marginalia dextra|art. 3.}}
+ Vtrum per quaelibet opera augeatur gratia, et caritas, reseruetur in materiam de Caritate in secunda secundae.
+ 
+-{{c|'''EX SECVNDA SECVNDAE.'''}}
++<section end="capitulum010" /><section begin="capitulum011" />{{c|'''EX SECVNDA SECVNDAE.'''}}
+ 
+ {{marginalia dextra|q. 4 ar. 3.}}
+-NOn tractetur hic, sed infra in materia de Caritate, an Caritas sit forma omnium virtutum in genere.<noinclude></noinclude>+NOn tractetur hic, sed infra in materia de Caritate, an Caritas sit forma omnium virtutum in genere.<section end="capitulum011" /><noinclude></noinclude>

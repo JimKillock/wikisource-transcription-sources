@@ -1,0 +1,6 @@
+<noinclude><pagequality level="1" user="" /></noinclude><section begin="capitulum001" />{{c|'''RATIO, ATQVE INSTITVTIO STVDIORVM SOCIETATIS IESV.'''}}
+
+<section end="capitulum001" /><section begin="capitulum002" />{{c|'''REGVLAE PROVINCIALIS.'''}}
+
+{{marginalia dextra|Finis studiorum Societatis.}}
+1 CVM ex primarijs Societatis Nostrae ministerijs vnum sit, omnes disciplinas Instituto nostro congruentes ita proximis tradere, vt inde ad Conditoris, ac Redemptoris nostri {{marginalia dextra|p. 4. prooem. et c. 12. §. 1. p. 10. §. 3.}} cognitionem, atque amorem excitentur: omni studio curandum sibi putet Praepositus Prouincialis, vt tam multiplici scholarum nostrarum labori fructus, quem gratia<section end="capitulum002" /><noinclude></noinclude>

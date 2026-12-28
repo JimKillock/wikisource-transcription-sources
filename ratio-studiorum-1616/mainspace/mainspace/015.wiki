@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=De Eucharistia
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=De Baptismo|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/De Baptismo|Post=De Poenitentia|PostNomen=Ratio atque institutio studiorum Societatis Iesu/De Poenitentia}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=69 to=69 onlysection=capitulum015 />
+{{Liber|Ante=De Baptismo|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/De Baptismo|Post=De Poenitentia|PostNomen=Ratio atque institutio studiorum Societatis Iesu/De Poenitentia}}
+{{notae}}
+</div>

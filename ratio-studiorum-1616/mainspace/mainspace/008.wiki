@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Scholastica Theologia
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Hebraea lingua|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Linguae Hebraeae|Post=Quaestiones ex S. Thoma|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Catalogus aliquot quaestionum ex prima parte S. Thomae}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=48 to=53 />
+{{Liber|Ante=Hebraea lingua|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Linguae Hebraeae|Post=Quaestiones ex S. Thoma|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Catalogus aliquot quaestionum ex prima parte S. Thomae}}
+{{notae}}
+</div>

@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=De Matrimonio
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=De Poenitentia|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/De Poenitentia|Post=Casus conscientiae|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Casuum conscientiae}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=70 to=70 onlysection=capitulum017 />
+{{Liber|Ante=De Poenitentia|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/De Poenitentia|Post=Casus conscientiae|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Casuum conscientiae}}
+{{notae}}
+</div>

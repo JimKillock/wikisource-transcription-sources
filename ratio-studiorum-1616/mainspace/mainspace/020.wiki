@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Philosophia moralis
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Philosophia|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Philosophiae|Post=Mathematicae|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Mathematicae}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=81 to=81 />
+{{Liber|Ante=Philosophia|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Philosophiae|Post=Mathematicae|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Mathematicae}}
+{{notae}}
+</div>

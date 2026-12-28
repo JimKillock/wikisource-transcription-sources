@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Sacramenta in genere
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=III|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Ex Tertia Parte|Post=De Baptismo|PostNomen=Ratio atque institutio studiorum Societatis Iesu/De Baptismo}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=68 to=68 onlysection=capitulum013 />
+{{Liber|Ante=III|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Ex Tertia Parte|Post=De Baptismo|PostNomen=Ratio atque institutio studiorum Societatis Iesu/De Baptismo}}
+{{notae}}
+</div>

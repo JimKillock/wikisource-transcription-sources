@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Provincialis
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Titulus|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Ratio atque institutio studiorum Societatis Iesu|Post=Rectoris|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Rectoris}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=5 to=22 fromsection=capitulum002 />
+{{Liber|Ante=Titulus|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Ratio atque institutio studiorum Societatis Iesu|Post=Rectoris|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Rectoris}}
+{{notae}}
+</div>

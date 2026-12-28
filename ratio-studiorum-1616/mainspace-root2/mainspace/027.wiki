@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Praefectus Academiae
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Academia|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Academiae|Post=Academia Theologorum|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Academiae Theologorum et Philosophorum}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=165 to=165 />
+{{Liber|Ante=Academia|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Academiae|Post=Academia Theologorum|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Academiae Theologorum et Philosophorum}}
+{{notae}}
+</div>

@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=De Poenitentia
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=De Eucharistia|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/De Eucharistia|Post=De Matrimonio|PostNomen=Ratio atque institutio studiorum Societatis Iesu/De Matrimonio}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=69 to=70 fromsection=capitulum016 tosection=capitulum016 />
+{{Liber|Ante=De Eucharistia|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/De Eucharistia|Post=De Matrimonio|PostNomen=Ratio atque institutio studiorum Societatis Iesu/De Matrimonio}}
+{{notae}}
+</div>

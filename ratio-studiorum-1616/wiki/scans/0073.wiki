@@ -1,0 +1,12 @@
+ipsemet aperiat breuiter, vt generalem quandam notitiam, ac tanquam lucem in omnes illius tractationis partes praebeat. tum de proposita materia tres, quatuorue casus seligat, quos in collationum loco iubeat affigi, notato die, quo excutiendi sint.
+
+<!-- CAMENA note: Priuatum studium. -->
+8 De his casibus propositis consulant aliqui priuato studio singuli singulos auctores a Praeside distributos.
+
+<!-- CAMENA note: Exponendae, et disputandae sententiae. -->
+9 Postquam conuenerint, primum vtile esset a singulis, quid suus doctor habeat, quam breuissime referri; tum qui praeest interroget fere tres (quos satius est tempestiue praemoneri, et vicissim variari) quid sentiant de primo casu; postea ex his, quae dicta sunt ab illis, colligat ipse doctrinam tutiorem, et probabiliorem: eodem deinde ordine casum secundum, et reliquos deinceps eadem ratione excutiat. Illis casibus sic explicatis a praeside quam breuissime, et eo modo, qui seruandus est in disputationibus casuum, proponantur ijsdem de rebus dubitationes; respondente vno ex praemonitis, et ipso tandem, quid sentiendum sit, ad extremum edocente.
+
+<!-- CAMENA note: Extraordinaria collationum materia. -->
+10 Si quid vero alicui occurrat extra ordinariam harum collationum materiam: deferatur, si nihil obstat, ad Praesidem, vt in proxime futura collatione agitetur.
+
+{{c

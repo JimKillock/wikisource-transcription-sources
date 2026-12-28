@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Grammatica suprema
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Humanitas|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Humanitatis|Post=Grammatica media|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Mediae classis Grammaticae}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=135 to=139 />
+{{Liber|Ante=Humanitas|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Humanitatis|Post=Grammatica media|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Mediae classis Grammaticae}}
+{{notae}}
+</div>

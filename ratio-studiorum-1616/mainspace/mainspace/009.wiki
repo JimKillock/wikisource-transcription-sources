@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Quaestiones ex S. Thoma
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Scholastica Theologia|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Scholasticae Theologiae|Post=I-II|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Ex prima Secundae}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=54 to=59 tosection=capitulum009 />
+{{Liber|Ante=Scholastica Theologia|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Scholasticae Theologiae|Post=I-II|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Ex prima Secundae}}
+{{notae}}
+</div>

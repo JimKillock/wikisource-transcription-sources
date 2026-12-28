@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Classium inferiorum
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Praemia|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Leges praemiorum|Post=Rhetorica|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Rhetoricae}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=104 to=117 />
+{{Liber|Ante=Praemia|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Leges praemiorum|Post=Rhetorica|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Rhetoricae}}
+{{notae}}
+</div>

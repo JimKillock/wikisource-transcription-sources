@@ -1,0 +1,16 @@
+{{c|'''CATALOGVS ALIQVOT QVAESTIONVM Ex prima Parte S. Thomae.'''}}
+
+<!-- CAMENA note: Qu. 1. ar. 1. -->
+NIHIL hic de potentia neutra. Vtrum insit homini naturalis appetitus ad claram Dei visionem, disseratur in 1. 2. q. 3. art. 8. vel q. 5. art. 8.
+
+<!-- CAMENA note: art. 2. -->
+Quae pertinent ad naturam scientiae, et ad subalternationem scientiarum, non disputentur hic, sed supponantur ex Logica.
+
+<!-- CAMENA note: art. 3. -->
+Non agatur hic de rationibus formalibus obiectorum scibilium: neque an scientia sit vnus simplex habitus, et qualitas in genere; haec enim philosophorum sunt: sed his suppositis sufficit quaerere, an Theologia ex aliqua ratione peculiari sit vnus habitus, et vna simplex qualitas.
+
+<!-- CAMENA note: art. 4. -->
+Non disputentur, sed supponantur, quae dici solent de speculatiuo, et practico, vt sunt differentiae scientiarum.
+
+<!-- CAMENA note: art. 5. -->
+Non tractetur, quid sit certitudo assensus, quid firmitas, quid veritas, quid euidentia, et quotuplex; sunt enim Logicorum.

@@ -1,0 +1,10 @@
+{{c|'''REGVLAE ACADEMIAE Grammaticorum.'''}}
+
+<!-- CAMENA note: Grammatica exercitatio. -->
+1 PLerumque Moderator aliquid selectum ex Grammatica quasi praecurrens, quod in schola sunt habituri, vel ex auctore eleganti, et iucundo praeleget, vel etiam repetitionem instituet, exercitationemque eorum, quae in schola exposita sunt.
+
+<!-- CAMENA note: Repetitio. -->
+2 Initio Academiae semper vnus paratus veniet ad respondendum de ijs, quae proxima Academia dicta fuerint; aduersus quem terni, aut plures dubitationes, aut vernaculas locutiones latine vertendas proponere poterunt, eodemque modo praelectionem a Moderatore habitam statim recolent.
+
+<!-- CAMENA note: Disputatio. -->
+3 Frequenter, et acriter disputabitur, exercebitur interdum stylus, interdum memoria, variabuntur phrases, aliquid etiam ex versibus et graeca grammatica proponetur, et alia fient huiusmodi ex praescripto Moderatoris.

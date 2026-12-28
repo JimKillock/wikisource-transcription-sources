@@ -1,0 +1,6 @@
+sint, ad alia non veniatur.
+
+<!-- CAMENA note: Concertatio. -->
+9 Concertatio, seu exercitatio sita erit tum in ijs, quae alter aemulus in alterius scriptione deprehenderit; tum in ijs, in quibus prima hora se exercuerint, proponendis; tum vernaculis locutionibus inuicem ad syntaxis praescriptum exigendis (faciendumque, vt locutionem propositam statim, qui interrogatur, ijsdem reddat verbis, eamque paulisper meditatus non verbatim, sed quoad eius fieri potest, totam simul latine efferat) tum in difficilioribus nominibus, ac verbis, quae praesertim in praelectione occurrerint, vel continenti, vel interrupto casuum, ac temporum ordine, vel singulis per se, vel coniuncto simul adiectiuo, substantiuoque, et pronomine inflectendis, tum in rudimentorum definitionibus, et exemplis proferendis, tum in verborum flexionibus ex latino in patrium, ex patrio sermone in latinum celeriter vertendis, tum in ijs, quae actiua voce dicta sunt, passiue efferendis, tum in praeteritis, et supinis, tum in nominum generibus, et casibus quaecumque proposita fuerunt indicandis, et horum similibus, ad Praeceptoris arbitrium.
+
+{{c

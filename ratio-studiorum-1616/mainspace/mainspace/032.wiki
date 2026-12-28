@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Bidellus
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Scholastici|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Scholasticorum Nostrae Societatis|Post=Auditores externi|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae externorum auditorum Societatis}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=156 to=157 />
+{{Liber|Ante=Scholastici|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Scholasticorum Nostrae Societatis|Post=Auditores externi|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae externorum auditorum Societatis}}
+{{notae}}
+</div>

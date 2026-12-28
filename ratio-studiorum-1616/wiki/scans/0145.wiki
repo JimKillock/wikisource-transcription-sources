@@ -1,0 +1,7 @@
+{{c|'''REGVLAE PROFESSORIS infimae Classis Grammaticae.'''}}
+
+<!-- CAMENA note: Gradus. -->
+1 GRadus huius scholae est rudimen torum perfecta, syntaxis inchoata cognitio: incipit enim a declinationibus vsque ad commu nem verborum constructionem. Et quidem vbi duo erunt ordines, inferiori ex primo libro nomina, verba, rudimenta, praecepta quatuordecim de constructione, genera nominum tribuentur: superiori vero ex primo libro, de nominum declinatione sine appendicibus, et de praeteritis ac supinis: e secundo au em introductio syntaxis sine appen dicibus vsque ad Impersonalia. Graece vero inferior quidem ordo legere et scribere, superior vero nomina simplicia, verbum substantiuum, et barytonum ediscet. Ad praelectiones non nisi facillimae quaeque, atque ad hanc rem selectae, et si fieri potest, separatim excusae Ciceronis epistolae adhibeantur.
+
+<!-- CAMENA note: Diuisio tem poris. -->
+2 Diuisio temporis haec erit. Prima hora matutina memoriter M. Tullius, et Grammatica apud Decuriones recitetur, scripta a Decurionibus

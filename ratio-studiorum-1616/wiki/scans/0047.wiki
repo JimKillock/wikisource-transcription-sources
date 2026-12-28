@@ -1,0 +1,18 @@
+{{c|'''REGVLAE PROFESSORIS Linguae Hebraeae.'''}}
+
+<!-- CAMENA note: Interpretan di fidelitas. -->
+1 NIhil antiquius habeat, quam vt prima ipsa sanctae Scripturae verba per quam integra fide interpretetur.
+
+<!-- CAMENA note: Vulgatae de sensio. -->
+2 Inter cetera, ad quae eius intentio feratur, illud sit, vt versionem ab Ecclesia approbatam defendat.
+
+<!-- CAMENA note: Grammatica sacro tex tui iungenda. -->
+3 Initio anni prima Grammaticae rudimenta explicet: deinde dum reliquas persequitur institutiones, aliquem sacrae Scripturae librum ex facilioribus explanet.
+
+<!-- CAMENA note: Praecipua cura verborum. -->
+4 Dum sacros libros interpretatur, non tam in rebus, ac sententijs expendendis laboret, quam in vi, ac potestate verborum, ac proprijs eius linguae idiotismis, et in Grammaticae praeceptis iuxta germanum auctorum vsum obseruandis.
+
+<!-- CAMENA note: Linguae peregrinitas industria mol lienda. -->
+5 Ita denique se gerat in docendo, vt peregrinitas, et asperitas ea, qua nonnullis linguae huius studium laborare videtur, sua industria leniatur.
+
+{{c

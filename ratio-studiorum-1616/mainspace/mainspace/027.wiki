@@ -1,0 +1,14 @@
+{{titulus
+|Scriptor=Societatis Iesu
+|OperaeTitulus=Ratio atque institutio studiorum Societatis Iesu (1616)
+|OperaeWikiPagina=Ratio atque institutio studiorum Societatis Iesu
+|SubTitulus=Humanitas
+|Annus=1616
+|Liber=Ratio atque institutio studiorum SI 1616.pdf
+}}
+<div class="text">
+{{Liber|Ante=Rhetorica|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Rhetoricae|Post=Grammatica suprema|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Supremae Classis Grammaticae}}
+<pages index="Ratio atque institutio studiorum SI 1616.pdf" from=128 to=134 />
+{{Liber|Ante=Rhetorica|AnteNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Rhetoricae|Post=Grammatica suprema|PostNomen=Ratio atque institutio studiorum Societatis Iesu/Regulae Professoris Supremae Classis Grammaticae}}
+{{notae}}
+</div>
