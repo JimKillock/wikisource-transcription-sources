@@ -1,0 +1,6 @@
+# drafts, rendered scans and agent logs written by wstools.py books …
+work/
+__pycache__/
+*.tmp
+# CAMENA text cut at the printed pages: `books camena fetch`, see README
+camena/edition/
