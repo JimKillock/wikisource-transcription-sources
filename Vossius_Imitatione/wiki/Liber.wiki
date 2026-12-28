@@ -1,0 +1,19 @@
+{{:MediaWiki:Proofreadpage_index_template
+|Title=[[De imitatione]]
+|Language=la
+|Volume=
+|Author=[[Scriptor:Gerardus Joannes Vossius]]
+|Translator=
+|Editor=
+|Illustrator=
+|Publisher=
+|Address=
+|Year=
+|Source=[[:Fasciculus:Vossius Imitatione.pdf]]
+|Image=1
+|Progress=X
+|Pages=<pagelist />
+|Remarks=
+|Header=
+|Footer=
+}}
