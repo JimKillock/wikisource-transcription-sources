@@ -11,6 +11,12 @@ printed edition CAMENA transcribed (`sourceDesc`: place, printer, year), so the
 catalogue also tells us which edition to look for as a scan. Works split over
 several files (`_1`, `_3.2`, `_front`, `_idx`, `_index_II`) are one row.
 
+The headers come in two forms: older TEI.2 files write the tags bare
+(`<titleStmt>`), newer ones add TEIform attributes
+(`<titleStmt TEIform="titleStmt">`). `build_catalogue.py` reads both; with the
+bare form only, every file of the second kind gave a row with no author, title
+or edition (277 of 553 works, the Vossius texts among them).
+
 ## Files
 
 - `catalogue.tsv`: 553 works, tab-delimited, UTF-8, sorted by collection, author, work.
@@ -35,7 +41,7 @@ python3 build_catalogue.py --clone ../camena-neolatinlit   # reuse an existing c
 | `edition` | `sourceDesc` of the printed edition transcribed, e.g. `Köln: Hermann Demen, 1678.` |
 | `parts` | number of TEI files |
 | `pages` | `<pb>` page-break markers: an estimate of the printed pages |
-| `camena_path` | CAMENA's link for the text (may be a bare site path) |
+| `camena_path` | CAMENA's link for the text from the TEI header, usually the volume or collection page (e.g. `http://www.uni-mannheim.de/mateo/camenaref/vossius/`); blank where the header has none |
 | `files` | the TEI files of the work (take them with `wstools.py books camena clone` or from the mirror) |
 
 ## Choosing a new project

@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Build catalogue.tsv from the CAMENA TEI mirror (nevenjovanovic/camena-neolatinlit).
 
+Two header forms: bare TEI.2 tags and TEI.2 with TEIform attributes; both read.
+
 The mirror holds CAMENA's TEI XML texts (CC BY-SA). Each work has a TEI header
 with its author, title and the printed edition CAMENA transcribed (sourceDesc:
 place, printer, year); a work may be split into several XML files (_1, _2,
@@ -41,14 +43,21 @@ def first(pattern, s):
 
 
 def header(path):
+    # CAMENA's older TEI.2 files write the tags bare (<titleStmt>); the converted
+    # ones carry TEIform attributes (<titleStmt TEIform="titleStmt">), so every tag
+    # is matched with any attributes after its name.
     s = open(path, 'rb').read().decode('iso-8859-1', errors='replace')
-    stmt = first(r'<titleStmt>.*?</titleStmt>', s)
-    src = first(r'<sourceDesc>(.*?)</sourceDesc>', s)
-    return dict(title=text(first(r'<title>(.*?)</title>', stmt)),
-                short=text(first(r'<title type="short">(.*?)</title>', stmt)),
-                author=text(first(r'<author[^>]*>(.*?)</author>', stmt)),
-                edition=' ; '.join(text(b) for b in re.findall(r'<bibl[^>]*>(.*?)</bibl>', src, re.S)),
-                href=first(r'<note type="href">(.*?)</note>', stmt).strip(),
+    stmt = first(r'<titleStmt\b[^>]*>(.*?)</titleStmt\s*>', s)
+    src = first(r'<sourceDesc\b[^>]*>(.*?)</sourceDesc\s*>', s)
+    titles = [(re.search(r'type\s*=\s*"([^"]*)"', attrs, re.I), body)
+              for attrs, body in re.findall(r'<title\b([^>]*)>(.*?)</title\s*>', stmt, re.S | re.I)]
+    main = [text(body) for kind, body in titles if not kind or kind[1].lower() not in ('sub', 'short')]
+    short = [text(body) for kind, body in titles if kind and kind[1].lower() == 'short']
+    return dict(title=main[0] if main else '',
+                short=short[0] if short else '',
+                author=text(first(r'<author\b[^>]*>(.*?)</author\s*>', stmt)),
+                edition=' ; '.join(text(b) for b in re.findall(r'<bibl\b[^>]*>(.*?)</bibl\s*>', src, re.S)),
+                href=first(r'<note\b[^>]*type="href"[^>]*>(.*?)</note\s*>', s[:40000]).strip(),
                 pages=s.count('<pb'))
 
 
