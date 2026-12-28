@@ -1,0 +1,15 @@
+poem>
+ ''Vrgentur; ignotique, longâ Nocte, carent quia vate sacro. ''
+</poem>
+
+Itaque nec Herodotus dubitat ab istis verbis auspicari historiam suam {{marginalia dextra|''Herodoti Halicarnassensis historiae explicatio haec est: ut neque ea, quae gesta sunt, ex rebus humanis obliterentur longinquitate a vi: neque ingentia et admiranda opera, vel a Graecis edita, vel a Barbaris, gloriâ fraudentur.''}}: <!-- CAMENA gap: Greek word(s) -->. Quicum consentit illud Plinii {{marginalia dextra|''Lib. 5. epist. 8. quae ad Capitonem, vel, juxta alios, ad Tacitum.''}}, ut historiam scriberet, rogati: ''Mihi pulcrum imprimis videtur, non pati occidere, quibus aeternitas debeatur.'' Atque haec satis ostendunt, cur historiam Cicero {{marginalia dextra|''Lib. 2. de Orat.''}} appellet, ''testem temporum, lucem veritatis, vitam memoriae, et nunciam vetustatis.''
+
+Alter communis effectus est, ut ex singularibus universale praeceptum observetur: universale item praeceptum singularibus exemplis illustretur, et comprobetur. Quid enim certius, quam, ex mamoria eorum, quae plurimum contingunt, et observatione caussarum, ob quas contingunt, in omni vitae genere peritiam ac prudentiam nasci? unde scite Afranius {{marginalia dextra|''Apud Gellium. lib. 13. cap. 8.''}} dixit in togata, cui Sellae nomen;
+
+<poem>
+'' Vsus me genuit, mater peperit Memoria: Sophiam vocant me Graii, vos Sapientiam. ''
+</poem>
+
+Quod non de civili solum prudentia, sed etiam de scientiis, et quibusvis artibus, intelligi debet. Sane doctissimus philosophus Pomponatius, libro De incantationibus, cap. x, {{marginalia dextra|''pag. 121.''}} disertim ait; ''Sine historiis impossibile est, esse aliquem perfectum in naturali philosophiâ.'' Idem, cap. XII; {{marginalia dextra|''pag. 296.''}} ''Philosophi esse, caussam reddere effectuum naturalium. Hoc autem fieri non posse, nisi quando, quid factum,'' (<!-- CAMENA gap: Greek word(s) --> vocat Aristoteles,) ''sciatur. Effectus autem multos esse rarissimos. Ac historico propterea probatis historiis heic opus esse.''
+
+Peculiares effectus variant pro disciplinis. Nam exempla suppeditat: quorum alia pertinent ad disciplinam quampiam <!-- CAMENA gap: Greek word(s) --> {{marginalia dextra|''Instrumentalem.''}}, uti logicen, rhetoricen, caeterasqueue: alia ad disciplinam principalem: sive ejus finis sit <!-- CAMENA gap: Greek word(s) --> {{marginalia dextra|''Contemplatio.''}}, ut in physicis, arithmeticis, aliisque scientiis contemplativis, si metaphysica excipias: (quae inprimis <!-- CAMENA gap: Greek word(s) -->, verum ad vitam exempla non suppeditant:) sive finis sit <!-- CAMENA gap: Greek word(s) --> {{marginalia dextra|''Actio.''}}, ut in ethicis, oeconomicis, politicis; item in theologia, et jurisprudentia: sive is sit <!-- CAMENA gap: Greek word(s) --> {{marginalia dextra|''Effectio.''}}, ut in poetica, medicina, architectonica, pictura, sculptura, caeteris.

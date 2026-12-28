@@ -1,0 +1,19 @@
+iis, qui exordio ejusmodi utuntur, acclamari statim solet {{marginalia dextra|''Horat.''}},
+
+<poem>
+'' Parturiunt montes, nascetur ridiculus mus. ''
+</poem>
+
+Hoc ne usu veniat nobis, jubet Lucianus, ut omnia sint similia, et ejusdem coloris, atque ut reliquum corpus capiti respondeat: ne galea quidem aurea sit, thorax vero ex pannis vetustis, aut pellibus putridis; clypeus item salignus, tibialia conchis obsita, aut ex corio suillo facta.
+
+Nec debent ea esse nimis longa. quod tantumdem esset, ac siquis Rhodii illius colossi caput pumilioni imponeret.
+
+In contrarium vero peccant, qui prooemium plane omittunt. Quod idem Lucianus simile esse dicit, ac siquis hominem produceret sine capite. Solent vero tales defendere se, cum aliorum, tum Xenophontis exemplo, qui expeditionem Cyri minoris sic orditur: <!-- CAMENA gap: Greek word(s) --> {{marginalia dextra|''Darii, et Parysatidis filii fuere duo.''}} <!-- CAMENA gap: Greek word(s) -->. Sed respondet Lucianus, nescire istos, <!-- CAMENA gap: Greek word(s) --> {{marginalia dextra|''Esse prooemia quaedam vi ac potestate, quae fugiant multos.''}} <!-- CAMENA gap: Greek word(s) -->. quod alibi fusius declarat. Tamen Caesar quoque prooemio abstinet. Sed commentarios ille, non justam historiam, scripsit: ut non semel dictum.
+
+Illud extremo loco in considerationem venit, num in prooemio etiam invocare debeat historicus. Sane Xenophon in Oeconomico jubet <!-- CAMENA gap: Greek word(s) --> {{marginalia dextra|''Actionem omnem a Diis auspicari.''}} <!-- CAMENA gap: Greek word(s) -->. Philosophis quidem id in more fuisse, indicat Jamblichus in vita Pythagorae {{marginalia dextra|''Initi[?] operis.''}}. Ac antiquos quoque oratores id facere consuêsse, testis est Servius in illud XI AEn.
+
+<poem>
+'' Praefatus Divos solio rex infit ab alto. ''
+</poem>
+
+Ubi et Ciceronis illud tangit ex Divinatione: ''Tu horum nihil metuis, nihil cogitas, et siquid ex vetere aliqua oratione,'' JOVEM EGO OPTIMUM MAXIMUM, ''aut aliquid ejusmodi, discere potueris, praeclare te paratum in judicium venturum arbitraris.'' De poetis vero satius puto tacere. Nam nemo adeo est a Musis alienus, ut initio operis illas ab iis invocari ignoret. Sed de historicis id dici non potest: quippe qui invocationem soleant omittere. Unde Livius praefationem suam ita claudit: ''Sed querelae ne tum quidem gratae futurae, cum forsitan et necessariae erunt: ab initio certe tantae ordiendae rei absint. Cum bonis potius ominibus, votisque ac precationibus deorum dearumque, si, ut poetis, nobis quoque mos esset, libentius inciperemus, ut orsis tantum operis successus prosperos darent.'' Etiam Lucianus {{marginalia dextra|''Lib. de hist. scrib.''}}, de ineptis quibusdam historicis agens, inter alia inquit: <!-- CAMENA gap: Greek word(s) --> {{marginalia dextra|''Ac unus quidem ipsorum statim a Musis exordiebatur, invocando deas, ut ipsae opus hoc scribenti adesse vellent.''}} <!-- CAMENA gap: Greek word(s) -->. Deinde more suo salse hunc

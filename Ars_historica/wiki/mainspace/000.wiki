@@ -1,0 +1,46 @@
+{{titulus
+|Scriptor=Gerardus Joannes Vossius
+|OperaeTitulus=Gerardi Joannis Vossii Ars historica, sive Liber de Historices et Historiae Natura, Historiaeque scribendae praeceptis
+|OperaeWikiPagina=Ars historica
+|Editio=Ex Officina Joannis Maire
+|Annus=1653
+|Liber=Ars historica.pdf
+}}
+<div class="text">
+{{Liber|Ante=|AnteNomen=|Post=Ars historica|PostNomen=Ars historica/Ars historica}}
+<pages index="Ars historica.pdf" from=1 to=12 />
+
+* [[Ars historica/Ars historica|Ars historica]]
+* [[Ars historica/Caput II|CAP. II]]
+* [[Ars historica/Caput III|CAP. III]]
+* [[Ars historica/Caput IV|CAP. IV]]
+* [[Ars historica/Caput V|CAP. V]]
+* [[Ars historica/Caput VI|CAP. VI]]
+* [[Ars historica/Caput VII|CAP. VII]]
+* [[Ars historica/Caput VIII|CAP. VIII]]
+* [[Ars historica/Caput IX|CAPUT IX]]
+* [[Ars historica/Caput XI|CAP. XI]]
+* [[Ars historica/Caput XII|CAP. XII]]
+* [[Ars historica/Caput XIII|CAPUT XIII]]
+* [[Ars historica/Caput XIV|CAP. XIV]]
+* [[Ars historica/Caput XV|CAP. XV]]
+* [[Ars historica/Caput XVI|CAP. XVI]]
+* [[Ars historica/Caput XVII|CAP. XVII]]
+* [[Ars historica/Caput XVIII|CAP. XVIII]]
+* [[Ars historica/Caput XIX|CAP. XIX]]
+* [[Ars historica/Caput XX|CAP. XX]]
+* [[Ars historica/Caput XXI|CAP. XXI]]
+* [[Ars historica/Caput XXII|CAP. XXII]]
+* [[Ars historica/Caput XXIII|CAPUT XXIII]]
+* [[Ars historica/Caput XXIV|CAP. XXIV]]
+* [[Ars historica/Caput XXV|CAPUT XXV]]
+* [[Ars historica/Caput XXVI|CAP. XXVI]]
+* [[Ars historica/Caput XXVII|CAP. XXVII]]
+* [[Ars historica/Caput XXVIII|CAPUT XXVIII]]
+* [[Ars historica/Caput XXIX|CAP. XXIX]]
+* [[Ars historica/Caput XXX|CAP. XXX]]
+* [[Ars historica/Caput XXXI|CAP. XXXI]]
+* [[Ars historica/Caput XXXII|CAP. XXXII]]
+{{Liber|Ante=|AnteNomen=|Post=Ars historica|PostNomen=Ars historica/Ars historica}}
+{{notae}}
+</div>

@@ -1,0 +1,11 @@
+<pagelist
+1=cvr
+2to4=–
+5=Titulus
+6=–
+7=Epistula
+8to12=–
+13=1
+167=Synopsis
+168to172=–
+/>

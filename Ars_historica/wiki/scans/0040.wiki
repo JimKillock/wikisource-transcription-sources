@@ -1,0 +1,16 @@
+cujus rei exemplum esse potest Ulysses Homericus, qui, non sine magnis calamitatibus{{marginalia dextra|''Homer. Od. a.''}},
+
+<!-- CAMENA gap: Greek word(s) -->
+<poem>
+{{marginalia dextra|''Multorum mores hominum cognovit et urbes.''}}. 
+</poem>
+
+Dispar vero, ut dixi, historiae ratio est: quippe ubi alienos errores, ac casus, (ut pulchre Polybius disserit lib. I. postquam Atilii Reguli cladem exposuerat,) sine ullo periculo nostro, videamus: ubi item res prope omnes, adeo locis et temporibus distantes, in una quasi tabella ob oculos ponantur. Atque haec de effectis primariis dicta sunto.
+
+Secundarii vero effectus sunt duo. Eorum unus est voluptas, et delectatio; quae tergemino ex fonte promanat. Ac primum ex eo, quia historia res singulares tractet, quae cum sensuum objecta sint, facile a quo vis intelliguntur. Deinde vero ex varietate summâ, quae saepe mirandos habet eventus. Ac denique inde, quod aliena pericula videamus salvi ipsi atque incolumes: quae res hominibus jucunda esse solet; juxta illud Lucretii{{marginalia dextra|''In prooemio lib.'' 2.}},
+
+<poem>
+'' Suave, mari magno turbantibus aequora ventis, Eterra magnum alterius spectare laborem: Non quia vexari quemquam est jucunda voluptas; Sed, quibus ipse malis careas, quia cernere suave est. ''
+</poem>
+
+Est hoc de effectu illustris plane locus apud{{marginalia dextra|''Lib. 5. epist. 12. ad famil.''}} M. Ciceronem. Sic enim scribit epistolâ ad Lucceium: ''Nihil est aptius ad delectationem lectoris, quam temporum varietates, fortunaeque vicissitudines: quae etsi nobis optabiles in experiendo non fuerunt, in legendo tamen erunt jucundae. Habet enim praeteriti doloris secura recordatio delectationem: caeteris vero, nullâ perfunctis propriâ molestiâ, casus alienos sine ullo dolore intuentibus, etiam ipsa misericordia est jucunda. Quem enim nostrum ille moriens apud Mantineam Epaminondas non cum quadam miseratione delectat? qui tum denique sibi avelli jubet spiculum, posteaquam ei percontanti dictum est, clypeum esse salvum: ut etiam in vulneris dolore aequo animo cum laude moreretur. Cujus studium in legendo non erectum Themistoclis fugâ redituque retinetur? etenim ordo ipse annalium mediocriter nos retinet, quasi enumeratione fastorum. At viri saepe excellentis ancipites, variique casus habent admirationem, exspectationem, laetitiam, molestiam, spem, timorem: si vero exitu notabili concluduntur, expletur animus jucundissimae lectionis voluptate.'' Pertinet huc etiam Plinii{{marginalia dextra|''Lib. 5. epist.'' 8.}} illud ad Capitonem: ''Hoc prope sola historia polliceri videtur. Orationi enim, et carmini, est parvagratia, nisi eloquentia sit summa: historia quoquo modo scripta delectat. Sunt enim homines naturâ curiosi, et quamlibet nudâ rerum cognitione capiuntur; ut qui sermunculis etiam, fabulisque ducantur.'' Voluptatis istius,

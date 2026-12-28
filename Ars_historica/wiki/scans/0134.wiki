@@ -1,0 +1,13 @@
+ridet: <!-- CAMENA gap: Greek word(s) --> {{marginalia dextra|''Vides, quam concinnum principium, quam in promptu historia, quam tali orationis formae conveniens?''}} <!-- CAMENA gap: Greek word(s) -->; Nec obscura est ratio, cur historicos a poetis hac etiam parte differre putarint. Nam ita statuebant, in iis, qui ingenio ad historiam scribendam idoneo sint, et illis instructi disciplinis, quarum notitiâ historico opus est, nihil ulterius, praeter fidem et industriam, requiri: in poetis vero exigi spiritum {{marginalia dextra|''Lucian. de hist. scrib.''}} <!-- CAMENA gap: Greek word(s) --> {{marginalia dextra|''Divinum a Musis afflatum.''}}. unde illud Sulmonensis poetae {{marginalia dextra|''Lib. 3 de Arte.''}}:
+
+<poem>
+'' Est Deus in nobis, sunt et commercia caeli: Sedibus aethereis spiritus ille venit. ''
+</poem>
+
+Atque, ut idem alibi {{marginalia dextra|''Lib. 3 Amor. el. 8.''}} ait,
+
+Hinc ''sacri vates, et Divûm cura vocantur.'' Imo Plato ipse eos Deorum <!-- CAMENA gap: Greek word(s) --> {{marginalia dextra|''Interpretes ac ministros.''}} appellat in Ione: nempe quia caelitus veniat furor iste, quo correpti ea canunt, per quae Dii volunt hominibus mentem suam aperire.
+
+{{c|'''CAP. XXIV.'''}}
+
+''Acceditur ad ordinem, qui in narratione servari debet: is duplex; unus, quo temporis ratio habetur; alter, qui generum sequitur distributionem: et quando, vel hoc, vel isto, uti oporteat. Temporis ordinem a fama peti non debere. Quis ordo servandus sit in sex istis; quis egerit, quid, cur, quomodo, ubi, et quando. Quanto plus fructus capiatur ex historia, quae partes connectit; quam illis, quae de partibus seorsim agunt: et quis ordo historiae adeo luculentae. Riccobonus refellitur. Non semper temporis ordinem servari in historia, quae de totâ, vel pluribus etiam nationibus, tractat. Transeundi in eâ ratio. Thucydidem, dum accurate nimis tempus observat, subinde fieri obscurum: contra vero Tacitum, et alios, perspicuitatis caussâ, res diversi temporis simul complecti. <!-- CAMENA gap: Greek word(s) --> etiam in historia a Theone agnosci. De ordine, qui in Vitis observatur. Iudicium de ordine, quem historiae Augustae scriptores sequuntur.''

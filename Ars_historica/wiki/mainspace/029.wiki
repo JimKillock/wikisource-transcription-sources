@@ -1,0 +1,15 @@
+{{titulus
+|Scriptor=Gerardus Joannes Vossius
+|OperaeTitulus=Gerardi Joannis Vossii Ars historica, sive Liber de Historices et Historiae Natura, Historiaeque scribendae praeceptis
+|OperaeWikiPagina=Ars historica
+|SubTitulus=CAP. XXX
+|Editio=Ex Officina Joannis Maire
+|Annus=1653
+|Liber=Ars historica.pdf
+}}
+<div class="text">
+{{Liber|Ante=CAP. XXIX|AnteNomen=Ars historica/Caput XXIX|Post=CAP. XXXI|PostNomen=Ars historica/Caput XXXI}}
+<pages index="Ars historica.pdf" from=156 to=159 fromsection=capitulum029 tosection=capitulum029 />
+{{Liber|Ante=CAP. XXIX|AnteNomen=Ars historica/Caput XXIX|Post=CAP. XXXI|PostNomen=Ars historica/Caput XXXI}}
+{{notae}}
+</div>

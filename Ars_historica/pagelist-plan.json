@@ -1,0 +1,17 @@
+{
+  "index": "Liber:Ars historica.pdf",
+  "site": "la.wikisource.org",
+  "page_count": 172,
+  "runs": [
+    {"from": 1, "to": 1, "start": "cvr"},
+    {"from": 2, "to": 4, "start": "–"},
+    {"from": 5, "to": 5, "start": "Titulus"},
+    {"from": 6, "to": 6, "start": "–"},
+    {"from": 7, "to": 12, "start": "Epistula"},
+    {"from": 13, "to": 166, "start": 1},
+    {"from": 167, "to": 172, "start": "–"}
+  ],
+  "labels": {},
+  "verified": true,
+  "notes": "Dedicatory letter to Joannes Berckius, unnumbered in the print, scans 7-12."
+}
