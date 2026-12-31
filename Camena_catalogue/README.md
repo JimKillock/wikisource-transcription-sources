@@ -4,37 +4,47 @@ One row per work in CAMENA (Corpus Automatum Multiplex Electorum Neolatinitatis
 Auctorum, University of Mannheim), the collection of early modern Latin texts
 we use as the reference text when aligning a book to its scan.
 
+Since the De fontibus catalogue (2026-12-31), `catalogue.tsv` is written by
+`python3 wstools.py books sources build` in the tools repository
+([wikisource-transcription-tools](https://github.com/JimKillock/wikisource-transcription-tools)),
+from the same TEI mirror, together with `sources/Camena.json` (the CAMENA part
+of the De fontibus catalogue, published on Latin Wikisource as
+`Modulus:De fontibus/Camena.json`; see `sources/README.md`). The table is the
+same data for `grep`: one row per work, 520 works.
+
 The list is built from the TEI XML of every CAMENA text, as mirrored by
 [nevenjovanovic/camena-neolatinlit](https://github.com/nevenjovanovic/camena-neolatinlit)
 (CC BY-SA, 1,751 files). Each TEI header names the author, the title and the
 printed edition CAMENA transcribed (`sourceDesc`: place, printer, year), so the
 catalogue also tells us which edition to look for as a scan. Works split over
-several files (`_1`, `_3.2`, `_front`, `_idx`, `_index_II`) are one row.
+several files (`_1`, `_3.2`, `_front`, `_idx`, `_index_II`, `_back`) are one row.
 
 The headers come in two forms: older TEI.2 files write the tags bare
 (`<titleStmt>`), newer ones add TEIform attributes
-(`<titleStmt TEIform="titleStmt">`). `build_catalogue.py` reads both; with the
-bare form only, every file of the second kind gave a row with no author, title
-or edition (277 of 553 works, the Vossius texts among them).
+(`<titleStmt TEIform="titleStmt">`). Both are read; with the bare form only,
+every file of the second kind gave a row with no author, title or edition (277
+of 553 works, the Vossius texts among them).
+
+Changes since the first version of this table: a work's `_back` file is part
+of the work, not a row of its own (553 rows became 520); and four works that
+sit in two CAMENA collections have the collection in the `work` column
+(`poemata:pontanusflorida`, `thesaurus:pontanusflorida`, `historicapolitica:bisseliusleo` …).
 
 ## Files
 
-- `catalogue.tsv`: 553 works, tab-delimited, UTF-8, sorted by collection, author, work.
-- `build_catalogue.py`: rebuilds `catalogue.tsv` from the mirror. It clones the
-  mirror (blobless, ~600 MB checked out) into `work/` (git-ignored) unless it is
-  already there, then writes the table.
-
-```bash
-python3 build_catalogue.py                 # clone into work/camena-neolatinlit and rebuild
-python3 build_catalogue.py --clone ../camena-neolatinlit   # reuse an existing clone
-```
+- `catalogue.tsv`: 520 works, tab-delimited, UTF-8, sorted by collection, author, work; written by `books sources build`, do not edit by hand.
+- `build_catalogue.py`: the first version of the table builder, superseded by
+  `python3 wstools.py books sources build` (it still works and writes the old
+  553-row form, with `_back` files as rows). It clones the mirror (blobless,
+  ~600 MB checked out) into `work/` (git-ignored) unless it is already there,
+  then writes the table.
 
 ## Columns
 
 | column | meaning |
 | --- | --- |
 | `collection` | CAMENA collection: `cera` (epistolae, early modern letters), `historicapolitica` (history and politics), `poemata` (poetry), `thesaurus` (erudition, including the SJ texts) |
-| `work` | file stem shared by the work's TEI files |
+| `work` | file stem shared by the work's TEI files; `<collection>:<stem>` when the stem is used in two collections |
 | `author` | `author` from the TEI header (as CAMENA gives it, e.g. `Masen, Jakob SJ`) |
 | `title` | longest full title among the work's files |
 | `short_title` | CAMENA's short title (`Title. - Place, year.`), where present |

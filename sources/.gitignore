@@ -1,0 +1,6 @@
+# git clones the build reads (books sources build clones them here)
+mirrors/
+# tool caches (the default wscorpus corpora folder, __pycache__)
+work/
+corpora/
+__pycache__/
