@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Build catalogue.tsv from the CAMENA TEI mirror (nevenjovanovic/camena-neolatinlit).
 
+Superseded by `python3 wstools.py books sources build` in wikisource-transcription-tools
+(2026-12-31), which writes catalogue.tsv together with sources/Camena.json, with a work's
+_back file as part of the work. Kept for the old standalone use; its table still has 553 rows.
+
 Two header forms: bare TEI.2 tags and TEI.2 with TEIform attributes; both read.
 
 The mirror holds CAMENA's TEI XML texts (CC BY-SA). Each work has a TEI header

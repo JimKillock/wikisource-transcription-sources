@@ -1,0 +1,12 @@
+{
+"schema": 1,
+"work": "Ars_historica",
+"record": "camena:Vossius_ars_historica",
+"generated": "2026-12-31T16:05:00Z",
+"queries": [
+{"provider": "internet_archive", "query": "title:(ars historica) AND mediatype:texts", "url": "https://archive.org/advancedsearch.php?q=title%3A%28ars+historica%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=publisher&output=json", "at": "2026-12-31T16:03:40Z", "status": "ok", "error": null, "hits": [{"id": "bub_gb_5iaj9ZU5a8IC", "url": "https://archive.org/details/bub_gb_5iaj9ZU5a8IC", "title": "Gerardi Joannis Vossii Ars historica…", "year": 1653, "publisher": "ex officinâ Joannis Maire", "place": null, "kind": "scan", "text_layer": "ocr", "viewability": "full", "edition_match": "same", "note": null}, {"id": "bub_gb_Du0netVzsEsC", "url": "https://archive.org/details/bub_gb_Du0netVzsEsC", "title": "Gerardi Ioannis Vossij Ars Historica…", "year": 1623, "publisher": "apud Ioannem Maire", "place": null, "kind": "scan", "text_layer": "ocr", "viewability": "unknown", "edition_match": "other", "note": null}, {"id": "bib_fict_4102748", "url": "https://archive.org/details/bib_fict_4102748", "title": "Ars historica, sive De Historiæ… naturâ…", "year": 1623, "publisher": "Leiden : Apud Ioannem Maire", "place": "Leiden", "kind": "scan", "text_layer": null, "viewability": "unknown", "edition_match": "other", "note": "Internet Archive bibliographic record"}, {"id": "bub_gb_k0j7cfam5Q0C", "url": "https://archive.org/details/bub_gb_k0j7cfam5Q0C", "title": "Ars Historica Lavrentii DVCCII", "year": 1604, "publisher": null, "place": null, "kind": "scan", "text_layer": "ocr", "viewability": "unknown", "edition_match": "other", "note": "false positive: Ducci's Ars historica"}]},
+{"provider": "google_books", "query": "intitle:\"ars historica\" inauthor:vossius", "url": "https://www.googleapis.com/books/v1/volumes?q=intitle:%22ars+historica%22+inauthor:vossius", "at": "2026-12-31T16:03:41Z", "status": "error", "error": "HTTP 429: daily quota exceeded for the shared key; rerun with the owner's API key", "hits": []},
+{"provider": "gallica", "query": "dc.title all \"ars historica\" and dc.creator all \"vossius\"", "url": null, "at": "2026-12-31T16:03:42Z", "status": "error", "error": "Cloudflare challenge on the SRU endpoint from this network", "hits": []},
+{"provider": "hathi_trust", "query": "\"Ars historica\" Vossius (full text)", "url": null, "at": "2026-12-31T16:04:00Z", "status": "skipped", "error": "HTML search returns 403 to scripts; check by hand", "hits": []}
+]
+}

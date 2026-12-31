@@ -1,0 +1,33 @@
+{
+"schema": 1,
+"notes": "Hand data for the De fontibus catalogue: QIDs checked by an editor (never overwritten by the build), la.ws links, scans known by hand. One item per line; run `python3 wstools.py books sources build` after editing and commit sources/*.json with it.",
+"authors": [
+{"qid": "Q1541", "name": "Cicero", "collections": {"augustana": ["Cicero"], "latin_library": ["cicero"], "perseus": ["phi0474"]}},
+{"qid": "Q1048", "name": "Julius Caesar", "collections": {"augustana": ["Caesar"], "latin_library": ["caesar", "caes"], "perseus": ["phi0448"]}},
+{"qid": "Q47160", "name": "Plautus", "collections": {"augustana": ["Plautus"], "latin_library": ["plautus"], "perseus": ["phi0119"]}},
+{"qid": "Q7198", "name": "Ovid", "collections": {"augustana": ["Ovid"], "latin_library": ["ovid"], "perseus": ["phi0959"]}},
+{"qid": "Q7170", "name": "Sallust", "collections": {"augustana": ["Sallustius"], "latin_library": ["sall"], "perseus": ["phi0631"]}},
+{"qid": "Q2161", "name": "Tacitus", "collections": {"augustana": ["Tacitus"], "latin_library": ["tac"], "perseus": ["phi1351"]}},
+{"qid": "Q2054", "name": "Seneca the Younger", "collections": {"augustana": ["Seneca"], "latin_library": ["sen"], "perseus": ["phi1017", "stoa0255"]}},
+{"qid": "Q1398", "name": "Virgil", "collections": {"augustana": ["Vergilius"], "latin_library": ["verg"], "perseus": ["phi0690"]}},
+{"qid": "Q188646", "name": "Lucan", "collections": {"augustana": ["Lucan"], "latin_library": ["lucan"], "perseus": ["phi0917"]}},
+{"qid": "Q82778", "name": "Pliny the Elder", "collections": {"augustana": ["PliniusMaior"], "latin_library": ["pliny", "pliny1"], "perseus": ["phi0978"]}},
+{"qid": "Q102851", "name": "Boethius", "collections": {"augustana": ["Boethius"], "perseus": ["stoa0058"]}},
+{"qid": "Q8018", "name": "Augustine of Hippo", "collections": {"augustana": ["Augustinus"], "latin_library": ["august", "augustine"], "perseus": ["stoa0040"]}},
+{"qid": "Q44248", "name": "Jerome", "collections": {"augustana": ["Hieronymus"], "latin_library": ["jerome"], "perseus": ["stoa0162"]}},
+{"qid": "Q2039", "name": "Livy", "collections": {"augustana": ["Livius"], "latin_library": ["liv", "livy"], "perseus": ["phi0914"]}},
+{"qid": "Q243203", "name": "Statius", "collections": {"augustana": ["Statius"], "latin_library": ["statius"], "perseus": ["phi1020"]}},
+{"qid": "Q172048", "name": "Terence", "collections": {"augustana": ["Terentius"], "latin_library": ["ter"], "perseus": ["phi0134"]}},
+{"qid": "Q6197", "name": "Horace", "collections": {"augustana": ["Horatius"], "latin_library": ["hor", "horace"], "perseus": ["phi0893"]}},
+{"qid": "Q193800", "name": "Juvenal", "collections": {"augustana": ["Iuvenalis"], "latin_library": ["juvenal"], "perseus": ["phi1276"]}},
+{"qid": "Q10133", "name": "Suetonius", "collections": {"augustana": ["Suetonius"], "latin_library": ["suet", "suetonius"], "perseus": ["phi1348"]}},
+{"qid": "Q4295", "name": "Peter Abelard", "collections": {"augustana": ["Abaelardus"], "latin_library": ["abelard"]}},
+{"qid": "Q785925", "name": "Gerardus Vossius", "collections": {"camena": ["Vossius, Gerardus Joannes", "Vossius, Gerardus Johannes"]}},
+{"qid": "Q36380", "name": "Society of Jesus", "collections": {"camena": ["SJ"]}}
+],
+"records": [
+{"id": "camena:Vossius_ars_historica", "author_qid": "Q785925", "wikisource": {"index": "Liber:Ars historica.pdf", "mainspace": "Ars historica"}},
+{"id": "camena:vossiusimitatio", "author_qid": "Q785925", "wikisource": {"index": "Liber:Vossius Imitatione.pdf", "mainspace": null}, "notes": "Transcription in progress: Liber page and Pagina pages done, mainspace text not yet."},
+{"id": "camena:SJ_ratio_studiorum", "author_qid": "Q36380", "work_qid": "Q2538569", "scans": [{"provider": "commons", "id": "Ratio_atque_institutio_studiorum_SI_1616.pdf", "url": "https://commons.wikimedia.org/wiki/File:Ratio_atque_institutio_studiorum_SI_1616.pdf", "kind": "scan", "text_layer": "ocr", "viewability": "full", "edition_match": "same", "checked": "2026-12-31", "note": "Bayerische Staatsbibliothek copy bsb10569619, uploaded for the la.ws transcription"}], "wikisource": {"index": "Liber:Ratio atque institutio studiorum SI 1616.pdf", "mainspace": "Ratio atque institutio studiorum Societatis Iesu"}}
+]
+}
