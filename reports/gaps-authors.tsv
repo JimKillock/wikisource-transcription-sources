@@ -1,0 +1,1076 @@
+key	name	qid	works	collections	missing	suggestion
+name:12tables	12tables		1	latin_library: 12tables	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:a_f_g_g_pseudo_gruterus	A. F. G. G. (Pseudo-Gruterus)		6	camena: A. F. G. G. (Pseudo-Gruterus)	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:abbo	Abbo		1	augustana: Abbo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:abbofloracensis	abbofloracensis		1	latin_library: abbofloracensis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:abel_michael	Abel, Michael		1	camena: Abel, Michael	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:acidalius_valens	Acidalius, Valens		2	camena: Acidalius, Valens	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:adam	Adam		1	augustana: Adam	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:adam_melchior	Adam, Melchior		1	camena: Adam, Melchior	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:adherennium	AdHerennium		1	augustana: AdHerennium	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:adso	adso		3	augustana: Adso, latin_library: adso	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:aelredus	aelredus		2	augustana: Aelredus, latin_library: aelredus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:agnellus	Agnellus		1	augustana: Agnellus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:agnes	agnes		2	augustana: Agnes, latin_library: agnes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:agricola_georg	Agricola, Georg		1	camena: Agricola, Georg	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:alain_de_lille	Alain de Lille		2	latin_library: alanus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:alanus	Alanus		1	augustana: Alanus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:albert_of_aix	Albert of Aix		12	latin_library: albertofaix	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:albertano_of_brescia	Albertano of Brescia		11	latin_library: albertanus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:albertanus	Albertanus		1	augustana: Albertanus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:albertusmagnus	AlbertusMagnus		4	augustana: AlbertusMagnus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:alcestis	Alcestis		1	augustana: Alcestis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:alcuinus	Alcuinus		2	augustana: Alcuinus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:alfonsi	Alfonsi		2	augustana: Alfonsi	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:alfonsi_disciplina	alfonsi_disciplina		1	latin_library: alfonsi_disciplina	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:alkindus	Alkindus		1	augustana: Alkindus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:alpharabius	Alpharabius		4	augustana: Alpharabius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ambrosius	Ambrosius		9	augustana: Ambrosius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ammianus	Ammianus		1	augustana: Ammianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ammianus_marcellinus	Ammianus Marcellinus		2	latin_library: ammianus, perseus: stoa0023	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ammirato_scipione	Ammirato, Scipione		2	camena: Ammirato, Scipione	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ammirato_scipione_pflug_christoph_fox_morcillo_sebastian	Ammirato, Scipione; Pflug, Christoph; Fox Morcillo, Sebastian		2	camena: Ammirato, Scipione; Pflug, Christoph; Fox Morcillo, Sebastian	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ampelius	ampelius		1	latin_library: ampelius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:andreas_capellanus	Andreas Capellanus		3	latin_library: capellanus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:andreasbergoma	andreasbergoma		1	latin_library: andreasbergoma	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:andronicus	andronicus		1	latin_library: andronicus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:angelbertus	Angelbertus		1	augustana: Angelbertus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:angilbertus	Angilbertus		1	augustana: Angilbertus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:annalesregnifrancorum	annalesregnifrancorum		1	latin_library: annalesregnifrancorum	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:annalesvedastini	annalesvedastini		1	latin_library: annalesvedastini	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:anon_martyrio	anon_martyrio		1	latin_library: anon_martyrio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:anon_nev	anon_nev		1	latin_library: anon_nev	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:anonymus	Anonymus		1	augustana: Anonymus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:anonymusvalesianusi	AnonymusValesianusI		1	augustana: AnonymusValesianusI	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:anonymusvalesianusii	AnonymusValesianusII		1	augustana: AnonymusValesianusII	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:anselmepistula	anselmepistula		1	latin_library: anselmepistula	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:anselmproslogion	anselmproslogion		1	latin_library: anselmproslogion	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:anselmus	Anselmus		5	augustana: Anselmus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:antoniusasti	AntoniusAsti		3	augustana: AntoniusAsti	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:apicius	Apicius		3	augustana: Apicius, latin_library: apicius, perseus: phi2003	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:appendix_vergiliana	Appendix Vergiliana		11	perseus: phi0692	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:appverg_aetna	appverg_aetna		1	latin_library: appverg_aetna	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:appverg_catalepton	appverg_catalepton		1	latin_library: appverg_catalepton	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:appverg_ciris	appverg_ciris		1	latin_library: appverg_ciris	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:appvergcomp	appvergcomp		1	latin_library: appvergcomp	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:appvergculex	appvergculex		1	latin_library: appvergculex	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:apuleius	Apuleius		11	augustana: Apuleius, latin_library: apuleius, perseus: phi1212	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:aquoriacippus	AquoriaCippus		1	augustana: AquoriaCippus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:arator	Arator		3	augustana: Arator	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:arbroath	arbroath		1	latin_library: arbroath	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:archipoeta	Archipoeta		9	augustana: Archipoeta	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:archpoet	archpoet		1	latin_library: archpoet	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:arenhold_silvester_johannes	Arenhold, Silvester Johannes		1	camena: Arenhold, Silvester Johannes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:arnisaeus_henning	Arnisaeus, Henning		4	camena: Arnisaeus, Henning	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:arnobius_of_sicca	Arnobius of Sicca		7	latin_library: arnobius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:arnulfus	Arnulfus		1	augustana: Arnulfus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:arruntius	Arruntius		1	augustana: Arruntius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ascham_roger	Ascham, Roger		1	camena: Ascham, Roger	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:asconius	asconius		1	latin_library: asconius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:asserius	asserius		1	latin_library: asserius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:atrocianus_johannes	Atrocianus, Johannes		1	camena: Atrocianus, Johannes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:auctores_varii	Auctores varii		1	camena: Auctores varii	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:augustus	augustus		3	augustana: Augustus, latin_library: augustus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:aulus_gellius	Aulus Gellius		3	latin_library: gellius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:aurelius	Aurelius		2	augustana: Aurelius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:aurelius_victor	Aurelius Victor		1	latin_library: victor	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:aus_mos	aus_mos		1	latin_library: aus_mos	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ausonius	Ausonius		6	augustana: Ausonius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ausonius_decimus_magnus	Ausonius, Decimus Magnus		26	perseus: stoa0045	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:autrecourt	Autrecourt		1	augustana: Autrecourt	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:auxentius	Auxentius		1	augustana: Auxentius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:avancini_nicolai	Avancini, Nicolai		5	camena: Avancini, Nicolai	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ave_phoen	ave_phoen		1	latin_library: ave_phoen	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:aventinus_johannes	Aventinus, Johannes		2	camena: Aventinus, Johannes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:avianus	avianus		2	augustana: Avianus, latin_library: avianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:avienus	Avienus		6	augustana: Avienus, latin_library: avienus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:avity_pierre_d	Avity, Pierre d'		1	camena: Avity, Pierre d'	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:axio	axio		1	latin_library: axio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bacchanalia	Bacchanalia		1	augustana: Bacchanalia	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bacon	Bacon		1	augustana: Bacon	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:baier_ferdinand_jakob	Baier, Ferdinand Jakob		1	camena: Baier, Ferdinand Jakob	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:baier_johann_jacob	Baier, Johann Jacob		1	camena: Baier, Johann Jacob	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:balbus	balbus		1	latin_library: balbus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:balbus_hieronymus	Balbus, Hieronymus		1	camena: Balbus, Hieronymus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:balde_iacob	Balde, Iacob		1	camena: Balde, Iacob	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:balde_iacob_si	Balde, Iacob SI		1	camena: Balde, Iacob SI	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:balde_iacob_sj	Balde, Iacob SJ		1	camena: Balde, Iacob SJ	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:balde_jacob	Balde, Jacob		2	camena: Balde, Jacob	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:balde_jacob_sj	Balde, Jacob SJ		3	camena: Balde, Jacob SJ	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:balde_jakob	Balde, Jakob		1	camena: Balde, Jakob	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:baldo	baldo		2	augustana: Baldo, latin_library: baldo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:balticus_martin	Balticus, Martin		1	camena: Balticus, Martin	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:barth_caspar_von	Barth, Caspar von		3	camena: Barth, Caspar von	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bartholin_thomas	Bartholin, Thomas		2	camena: Bartholin, Thomas	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:barzaeus_johannes	Barzaeus, Johannes		1	camena: Barzaeus, Johannes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bassi	Bassi		1	augustana: Bassi	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:baudelaire	Baudelaire		1	augustana: Baudelaire	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:baumgarten	Baumgarten		1	augustana: Baumgarten	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bayeux	Bayeux		1	augustana: Bayeux	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bebel	bebel		2	augustana: Bebel, latin_library: bebel	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bebel_heinrich	Bebel, Heinrich		3	camena: Bebel, Heinrich	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:becmann_johann_christoph	Becmann, Johann Christoph		2	camena: Becmann, Johann Christoph	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bede	Bede		8	augustana: Bede	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:benedict	benedict		1	latin_library: benedict	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:benedictus	Benedictus		1	augustana: Benedictus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:berengar	berengar		1	latin_library: berengar	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bernardclairvaux	bernardclairvaux		1	latin_library: bernardclairvaux	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bernardcluny1	bernardcluny1		1	latin_library: bernardcluny1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bernardcluny2	bernardcluny2		1	latin_library: bernardcluny2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bernarduscluniacensis	BernardusCluniacensis		1	augustana: BernardusCluniacensis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bernegger_matthias	Bernegger, Matthias		2	camena: Bernegger, Matthias	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bersmann_gregor	Bersmann, Gregor		1	camena: Bersmann, Gregor	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bersmann_gregor_1538_1611	Bersmann, Gregor (1538-1611)		1	camena: Bersmann, Gregor (1538-1611)	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:besold_christoph	Besold, Christoph		17	camena: Besold, Christoph	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:beverwijck_jan_van	Beverwijck, Jan van		3	camena: Beverwijck, Jan van	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:beze_theodore_de	Bèze, Théodore de		2	camena: Bèze, Théodore de	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bidermann	Bidermann		1	augustana: Bidermann	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bidermann_jacob	Bidermann, Jacob		1	camena: Bidermann, Jacob	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bidermann_jacob_sj	Bidermann, Jacob SJ		1	camena: Bidermann, Jacob SJ	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bidermann_jakob	Bidermann, Jakob		4	camena: Bidermann, Jakob	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bidermann_jakob_sj	Bidermann, Jakob SJ		1	camena: Bidermann, Jakob SJ	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:biel	Biel		1	augustana: Biel	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:biella	Biella		1	augustana: Biella	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:biggs	biggs		1	latin_library: biggs	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bill_rights	bill_rights		1	latin_library: bill_rights	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bissel_johannes	Bissel, Johannes		1	camena: Bissel, Johannes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bisselius_iohannes_s_i	Bisselius, Iohannes S. i.		1	camena: Bisselius, Iohannes S. i.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bisselius_johannes	Bisselius, Johannes		1	camena: Bisselius, Johannes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bisselius_johannes_sj	Bisselius, Johannes SJ		3	camena: Bisselius, Johannes SJ	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:blesensis	blesensis		1	latin_library: blesensis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:boccaccio	Boccaccio		1	augustana: Boccaccio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bodin_jean	Bodin, Jean		1	camena: Bodin, Jean	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:boeckler_johann_heinrich	Boeckler, Johann Heinrich		3	camena: Boeckler, Johann Heinrich	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:boehme_johann	Boehme, Johann		1	camena: Boehme, Johann	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:boethius_of_dacia	Boethius of Dacia		2	latin_library: boethiusdacia	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:boethiusdacia	BoethiusDacia		3	augustana: BoethiusDacia	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bonaventura_itinerarium	bonaventura_itinerarium		1	latin_library: bonaventura_itinerarium	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bongars_jacques_de_lingelsheim_georg_michael	Bongars, Jacques de; Lingelsheim, Georg Michael		1	camena: Bongars, Jacques de; Lingelsheim, Georg Michael	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bornitz_jakob	Bornitz, Jakob		5	camena: Bornitz, Jakob	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:borrichius_olaus_ole_borch_oluf_bork	Borrichius, Olaus (Ole Borch; Oluf Bork)		1	camena: Borrichius, Olaus (Ole Borch; Oluf Bork)	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:boschius_jacobus	Boschius, Jacobus		1	camena: Boschius, Jacobus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bose_johann_andreas	Bose, Johann Andreas		1	camena: Bose, Johann Andreas	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:boskovic	boskovic		1	latin_library: boskovic	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bourgogne_nicolas_de	Bourgogne, Nicolas de		1	camena: Bourgogne, Nicolas de	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bovillus	Bovillus		2	augustana: Bovillus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:boym	boym		4	augustana: Boym, latin_library: boym	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:brant	Brant		2	augustana: Brant	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:brendanus	Brendanus		1	augustana: Brendanus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:brevechronicon	brevechronicon		1	latin_library: brevechronicon	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bruni	Bruni		1	augustana: Bruni	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bruno	Bruno		1	augustana: Bruno	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bry_johann_theodor_de	Bry, Johann Theodor de		1	camena: Bry, Johann Theodor de	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:buchanan	buchanan		1	latin_library: buchanan	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:buchner_august	Buchner, August		2	camena: Buchner, August	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:bultelius	Bultelius		2	latin_library: bultelius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:busbecq_ogier_ghislain_de	Busbecq, Ogier Ghislain de		2	camena: Busbecq, Ogier Ghislain de	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:caeciliusbalbus	caeciliusbalbus		2	augustana: CaeciliusBalbus, latin_library: caeciliusbalbus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:caesarius	Caesarius		1	augustana: Caesarius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:caesiusbassus	CaesiusBassus		4	augustana: CaesiusBassus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:calaminus_georgius	Calaminus, Georgius		1	camena: Calaminus, Georgius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:calpurniusflaccus	calpurniusflaccus		1	latin_library: calpurniusflaccus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:calpurniussiculus	calpurniussiculus		2	augustana: CalpurniusSiculus, latin_library: calpurniussiculus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:camerarius_joachim	Camerarius, Joachim		3	camena: Camerarius, Joachim	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:camerarius_joachimus_iohannes_ludovicus_brassicanus	Camerarius, Joachimus; Iohannes Ludovicus Brassicanus		1	camena: Camerarius, Joachimus; Iohannes Ludovicus Brassicanus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:camerarius_ludwig	Camerarius, Ludwig		1	camena: Camerarius, Ludwig	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:camerarius_philipp	Camerarius, Philipp		1	camena: Camerarius, Philipp	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:campanella	Campanella		2	augustana: Campanella	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:campanus_vodnansky_jan	Campanus-Vodnanský, Jan		1	camena: Campanus-Vodnanský, Jan	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:candidus_pantaleon	Candidus, Pantaleon		1	camena: Candidus, Pantaleon	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:capellanus	Capellanus		1	augustana: Capellanus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cardanus	Cardanus		1	augustana: Cardanus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cardinalium_congregatio	cardinalium congregatio		2	camena: cardinalium congregatio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:carmenarvale	CarmenArvale		1	augustana: CarmenArvale	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:carmendeprodicione	CarmenDeProdicione		1	augustana: CarmenDeProdicione	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:carmeninvictoriam	carmeninvictoriam		1	latin_library: carmeninvictoriam	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:carmensaliare	CarmenSaliare		1	augustana: CarmenSaliare	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:carmina_ioannis_pici_mirandulae	Carmina Ioannis Pici Mirandulae		5	latin_library: mirandola	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:carminaburana	CarminaBurana		5	augustana: CarminaBurana	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:carminacantabrigiensia	CarminaCantabrigiensia		1	augustana: CarminaCantabrigiensia	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:carolusiv	CarolusIV		1	augustana: CarolusIV	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:carolusmagnus	CarolusMagnus		4	augustana: CarolusMagnus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:carroll_alice_in_wonderland	Carroll: Alice in Wonderland		6	latin_library: alice	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cartari_vincenzo	Cartari, Vincenzo		1	camena: Cartari, Vincenzo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:casaubon_isaac_casaubon_mericus_et_al	Casaubon, Isaac; Casaubon, Mericus; et al.		1	camena: Casaubon, Isaac; Casaubon, Mericus; et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:casaubon_isaac_et_mericus_et_al	Casaubon, Isaac et Mericus et al.		5	camena: Casaubon, Isaac et Mericus et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:caselius_johannes	Caselius, Johannes		4	camena: Caselius, Johannes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:caspar_von_barth	Caspar von Barth		2	camena: Caspar von Barth	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cassiodorus	Cassiodorus		23	augustana: Cassiodorus, latin_library: cassiodorus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:catalogueliberien	catalogueliberien		1	latin_library: catalogueliberien	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cato	cato		2	latin_library: cato	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cato_dis	cato_dis		1	latin_library: cato_dis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cato_marcus_porcius	Cato, Marcus Porcius		1	perseus: stoa0079	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:catullus	catullus		3	augustana: Catullus, latin_library: catullus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:catullus_c_valerius	Catullus, C. Valerius		1	perseus: phi0472	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cellarius_christoph	Cellarius, Christoph		1	camena: Cellarius, Christoph	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cellarius_christoph_walchius_georgius	Cellarius, Christoph; Walchius, Georgius		1	camena: Cellarius, Christoph; Walchius, Georgius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:celsus	Celsus		4	augustana: Celsus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:celsus_aulus_cornelius	Celsus, Aulus Cornelius		1	perseus: phi0836	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:celtis	Celtis		1	augustana: Celtis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:celtis_conradus	Celtis, Conradus		2	camena: Celtis, Conradus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:celtis_odes	celtis_odes		1	latin_library: celtis_odes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:celtis_oratio	celtis_oratio		1	latin_library: celtis_oratio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:censorinus	censorinus		1	latin_library: censorinus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:chemnitz_bogislaus_philipp_von	Chemnitz, Bogislaus Philipp von		1	camena: Chemnitz, Bogislaus Philipp von	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:christ_johann_friedrich	Christ, Johann Friedrich		2	camena: Christ, Johann Friedrich	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:chytraeus_david_et_al	Chytraeus, David, et al.		1	camena: Chytraeus, David, et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:chytraeus_nathan	Chytraeus, Nathan		2	camena: Chytraeus, Nathan	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ciceroquintus	CiceroQuintus		2	augustana: CiceroQuintus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cisnerus_nicolaus	Cisnerus, Nicolaus		1	camena: Cisnerus, Nicolaus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cistaficoroni	CistaFicoroni		1	augustana: CistaFicoroni	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:clapmar_arnold	Clapmar, Arnold		2	camena: Clapmar, Arnold	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:claud_inscr	claud_inscr		1	latin_library: claud_inscr	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:claudian	Claudian		14	perseus: stoa0089	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:claudianus	Claudianus		5	augustana: Claudianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:claudius	Claudius		8	augustana: Claudius, latin_library: claudian	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:clitophon	clitophon		1	latin_library: clitophon	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cluver_johannes	Clüver, Johannes		1	camena: Clüver, Johannes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cocceji_vel_coccejus_heinrich_von	Cocceji [vel Coccejus], Heinrich von		1	camena: Cocceji [vel Coccejus], Heinrich von	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:colli_a_collibus_hippolyt_von_hippolytus_a	Colli (a Collibus), Hippolyt von (Hippolytus a)		1	camena: Colli (a Collibus), Hippolyt von (Hippolytus a)	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:columba1	columba1		1	latin_library: columba1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:columba2	columba2		1	latin_library: columba2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:columbus	columbus		2	augustana: Columbus, latin_library: columbus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:columella	Columella		13	latin_library: columella	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:columella_lucius_junius_moderatus	Columella, Lucius Junius Moderatus		1	perseus: phi0845	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:columnarostrata	ColumnaRostrata		1	augustana: ColumnaRostrata	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:comenius	Comenius		1	augustana: Comenius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:comenius_johann_amos	Comenius, Johann Amos		1	camena: Comenius, Johann Amos	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:commodian_de_saeculi_istius_fine	Commodian, De Saeculi Istius Fine		2	latin_library: commodianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:concilium	Concilium		1	augustana: Concilium	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:conring_hermann	Conring, Hermann		4	camena: Conring, Hermann	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:contzen_adam	Contzen, Adam		1	camena: Contzen, Adam	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:copernicus	Copernicus		1	augustana: Copernicus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cordus_euricius	Cordus, Euricius		1	camena: Cordus, Euricius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cornelia	Cornelia		1	augustana: Cornelia	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cornelius_nepos	Cornelius Nepos		3	latin_library: nepos	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:corvinus1	corvinus1		1	latin_library: corvinus1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:corvinus2	corvinus2		1	latin_library: corvinus2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:corvinus_elias	Corvinus, Elias		1	camena: Corvinus, Elias	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cotta	cotta		2	augustana: Cotta, latin_library: cotta	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:craig_johannes_et_al	Craig, Johannes; et al.		1	camena: Craig, Johannes; et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cramer_johann_friedrich	Cramer, Johann Friedrich		1	camena: Cramer, Johann Friedrich	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:creeds	creeds		1	latin_library: creeds	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:crell_johann	Crell, Johann		1	camena: Crell, Johann	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:curio_coelius_secundus	Curio, Coelius Secundus		1	camena: Curio, Coelius Secundus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:curione_celio_agostino_et_al	Curione, Celio Agostino, et al.		1	camena: Curione, Celio Agostino, et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:curtius_rufus	Curtius Rufus		1	latin_library: curtius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:curtius_rufus_quintus	Curtius Rufus, Quintus		1	perseus: phi0860	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:curtiusrufus	CurtiusRufus		1	augustana: CurtiusRufus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:cusa	Cusa		11	augustana: Cusa	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:dante	Dante		8	augustana: Dante, latin_library: dante	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:dares	dares		2	augustana: Dares, latin_library: dares	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:dares1	dares1		1	latin_library: dares1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:daum_christian	Daum, Christian		2	camena: Daum, Christian	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:dausque_claude	Dausque, Claude		1	camena: Dausque, Claude	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:deartepingendi	DeArtePingendi		1	augustana: DeArtePingendi	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:debury	debury		1	latin_library: debury	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:decausis	DeCausis		1	augustana: DeCausis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:declaratio	declaratio		1	latin_library: declaratio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:decretum	decretum		1	latin_library: decretum	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:dedekind_friedrich	Dedekind, Friedrich		1	camena: Dedekind, Friedrich	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:deexpugnatione	deexpugnatione		1	latin_library: deexpugnatione	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:defiguris	DeFiguris		1	augustana: DeFiguris	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:defixio	Defixio		1	augustana: Defixio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:della_casa_giovanni	Della Casa, Giovanni		1	camena: Della Casa, Giovanni	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:denis_michael	Denis, Michael		1	camena: Denis, Michael	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:descartes	descartes		10	augustana: Descartes, latin_library: descartes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:desiderius_erasmus	Desiderius Erasmus		3	camena: Desiderius Erasmus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:desmarests_roland	Desmarests, Roland		1	camena: Desmarests, Roland	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:dictacatonis	DictaCatonis		1	augustana: DictaCatonis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:diocletianus	Diocletianus		2	augustana: Diocletianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:dionysiusexiguus	DionysiusExiguus		4	augustana: DionysiusExiguus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:domesday	Domesday		1	augustana: Domesday	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:don	don		1	latin_library: don	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:donatioconstantini	DonatioConstantini		2	augustana: DonatioConstantini	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:donation	donation		1	latin_library: donation	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:donatus	Donatus		2	augustana: Donatus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:dositheus	Dositheus		1	augustana: Dositheus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:drunck	Drunck		1	augustana: Drunck	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:du_cange_charles_du_fresne	Du Cange, Charles du Fresne		4	camena: Du Cange, Charles du Fresne	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:dudo	Dudo		1	augustana: Dudo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:duenos	Duenos		1	augustana: Duenos	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:dungalus	Dungalus		2	augustana: Dungalus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:dupuy_jacques	Dupuy, Jacques		1	camena: Dupuy, Jacques	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ebulo	ebulo		1	latin_library: ebulo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ecbasis	Ecbasis		1	augustana: Ecbasis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:echardus	Echardus		1	augustana: Echardus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:egeria	Egeria		1	augustana: Egeria	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:egeria1	egeria1		1	latin_library: egeria1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:egeria2	egeria2		1	latin_library: egeria2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ein	ein		1	latin_library: ein	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:einhardus	Einhardus		1	augustana: Einhardus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:einsidlensia	Einsidlensia		1	augustana: Einsidlensia	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:emma	Emma		1	augustana: Emma	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ency_fides	ency_fides		1	latin_library: ency_fides	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:enn	enn		1	latin_library: enn	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ennodius	ennodius		1	latin_library: ennodius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ep_priapismo	ep_priapismo		1	latin_library: ep_priapismo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:epistaustras	epistaustras		1	latin_library: epistaustras	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:epistulademetrias	EpistulaDemetrias		1	augustana: EpistulaDemetrias	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:epitaphs	epitaphs		1	latin_library: epitaphs	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:epitomecononiana	epitomecononiana		1	latin_library: epitomecononiana	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:epitomefeliciana	epitomefeliciana		1	latin_library: epitomefeliciana	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:erasmus	Erasmus		7	augustana: Erasmus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:erasmus_of_rotterdam	Erasmus of Rotterdam		7	latin_library: erasmus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:erchempert	erchempert		1	latin_library: erchempert	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:eriugena	Eriugena		2	augustana: Eriugena	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:estienne_henri	Estienne, Henri		1	camena: Estienne, Henri	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:estienne_robert	Estienne, Robert		21	camena: Estienne, Robert	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ettmuller_michael	Ettmüller, Michael		1	camena: Ettmüller, Michael	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:eucherius	eucherius		1	latin_library: eucherius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:eugippius	eugippius		2	augustana: Eugippius, latin_library: eugippius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:eutropius	Eutropius		2	augustana: Eutropius, latin_library: eutropius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:evangelistarium	Evangelistarium		1	augustana: Evangelistarium	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:exivi	exivi		1	latin_library: exivi	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:exuperantius	exuperantius		1	latin_library: exuperantius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:faba	Faba		1	augustana: Faba	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:fabe	fabe		1	latin_library: fabe	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:fabricius_georg_chemnicensis	Fabricius, Georg (Chemnicensis)		1	camena: Fabricius, Georg (Chemnicensis)	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:fabricius_vincentius	Fabricius, Vincentius		2	camena: Fabricius, Vincentius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:falcandus	falcandus		1	latin_library: falcandus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:falcone	falcone		1	latin_library: falcone	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ferraria	ferraria		1	latin_library: ferraria	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:festus	festus		2	augustana: Festus, latin_library: festus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:fibonacci	Fibonacci		1	augustana: Fibonacci	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:fibula	Fibula		1	augustana: Fibula	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ficino	ficino		1	latin_library: ficino	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:flaminius	Flaminius		1	augustana: Flaminius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:fleming_paul	Fleming, Paul		1	camena: Fleming, Paul	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:fletcher	fletcher		1	latin_library: fletcher	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:flittner_johann	Flittner, Johann		1	camena: Flittner, Johann	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:florus	Florus		2	augustana: Florus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:florus1	florus1		1	latin_library: florus1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:florus2	florus2		1	latin_library: florus2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:florus_lucius_annaeus	Florus, Lucius Annaeus		1	perseus: phi1242	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:foedusaeternum	foedusaeternum		1	latin_library: foedusaeternum	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:forsett1	forsett1		1	latin_library: forsett1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:forsett2	forsett2		1	latin_library: forsett2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:forstner_christoph_von	Forstner, Christoph von		4	camena: Forstner, Christoph von	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:fragmentumlaurentianum	fragmentumlaurentianum		1	latin_library: fragmentumlaurentianum	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:francis_bacon	Francis Bacon		18	latin_library: bacon	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:franciscus	Franciscus		2	augustana: Franciscus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:franciscusprato	FranciscusPrato		1	augustana: FranciscusPrato	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:fredegarius	fredegarius		1	latin_library: fredegarius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:fredugis_cella_alcuini	[Fredugis]: Cella Alcuini		3	latin_library: alcuin	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:freher_marquard	Freher, Marquard		6	camena: Freher, Marquard	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:fridericusii	FridericusII		2	augustana: FridericusII	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:frischlin_nicodemus	Frischlin, Nicodemus		1	camena: Frischlin, Nicodemus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:frischlin_nikodemus	Frischlin, Nikodemus		3	camena: Frischlin, Nikodemus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:frischlinus_nicodemus	Frischlinus, Nicodemus		1	camena: Frischlinus, Nicodemus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:fritsch_ahasver	Fritsch, Ahasver		18	camena: Fritsch, Ahasver	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:frodebertus	frodebertus		1	latin_library: frodebertus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:frontinus	Frontinus		4	augustana: Frontinus, latin_library: frontinus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:fronto	fronto		1	latin_library: fronto	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:fulgentius	Fulgentius		8	augustana: Fulgentius, latin_library: fulgentius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:furstenberg_ferdinand_von	Fürstenberg, Ferdinand von		1	camena: Fürstenberg, Ferdinand von	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gaditana	Gaditana		4	augustana: Gaditana	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gaius	Gaius		5	augustana: Gaius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gaius1	gaius1		1	latin_library: gaius1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gaius2	gaius2		1	latin_library: gaius2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gaius3	gaius3		1	latin_library: gaius3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gaius4	gaius4		1	latin_library: gaius4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:galfredusvinosalvo	GalfredusVinoSalvo		1	augustana: GalfredusVinoSalvo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:galfridus	Galfridus		3	augustana: Galfridus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:galileo	galileo		1	latin_library: galileo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gallus	Gallus		1	augustana: Gallus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:garcilaso	garcilaso		1	latin_library: garcilaso	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gariglianovas	GariglianoVas		1	augustana: GariglianoVas	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:garland	garland		1	latin_library: garland	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:garmann_christian_friedrich_et_al	Garmann, Christian Friedrich, et. al.		1	camena: Garmann, Christian Friedrich, et. al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gauss	gauss		2	augustana: Gauss, latin_library: gauss	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gdemorbecca	GdeMorbecca		1	augustana: GdeMorbecca	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gellius	Gellius		1	augustana: Gellius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gellius_aulus	Gellius, Aulus		1	perseus: phi1254	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gentilis_scipio	Gentilis, Scipio		1	camena: Gentilis, Scipio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gentilis_scipio_rittershusius_cunradus	Gentilis, Scipio; Rittershusius, Cunradus		1	camena: Gentilis, Scipio; Rittershusius, Cunradus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:georgijevic_bartolomej	Georgijevic, Bartolomej		2	camena: Georgijevic, Bartolomej	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gerardus	Gerardus		2	augustana: Gerardus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gerhard_johann_adressat	Gerhard, Johann [Adressat]		1	camena: Gerhard, Johann [Adressat]	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:germanicus	germanicus		1	latin_library: germanicus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:germanus	Germanus		1	augustana: Germanus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gervasius	Gervasius		1	augustana: Gervasius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gesner_conrad	Gesner, Conrad		1	camena: Gesner, Conrad	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gesner_johann_matthias	Gesner, Johann Matthias		1	camena: Gesner, Johann Matthias	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gesner_johannes_matthias	Gesner, Johannes Matthias		1	camena: Gesner, Johannes Matthias	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gesta_francorum	Gesta Francorum		10	latin_library: gestafrancorum	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gestarom	gestarom		1	latin_library: gestarom	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gestaromanorum	GestaRomanorum		1	augustana: GestaRomanorum	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gioacchino	gioacchino		1	latin_library: gioacchino	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:giovio_paolo	Giovio, Paolo		1	camena: Giovio, Paolo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gobler_justin	Göbler, Justin		1	camena: Göbler, Justin	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:godefridus	Godefridus		1	augustana: Godefridus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:godfrey_epigrammata	godfrey_epigrammata		1	latin_library: godfrey_epigrammata	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:godfrey_epigrammatahist	godfrey_epigrammatahist		1	latin_library: godfrey_epigrammatahist	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:goethe	Goethe		4	augustana: Goethe	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:goldast_melchior_et_al	Goldast, Melchior; et al.		1	camena: Goldast, Melchior; et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:golias	Golias		1	augustana: Golias	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:graevius_johannes_georgius_et_al	Graevius, Johannes Georgius; et al.		1	camena: Graevius, Johannes Georgius; et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:grattius	grattius		2	augustana: Grattius, latin_library: grattius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gravissimas	gravissimas		1	latin_library: gravissimas	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:greg	greg		1	latin_library: greg	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gregdecretals1	gregdecretals1		1	latin_library: gregdecretals1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gregdecretals2	gregdecretals2		1	latin_library: gregdecretals2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gregdecretals3	gregdecretals3		1	latin_library: gregdecretals3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gregdecretals4	gregdecretals4		1	latin_library: gregdecretals4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gregdecretals5	gregdecretals5		1	latin_library: gregdecretals5	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gregorius	Gregorius		2	augustana: Gregorius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gregoriusix	GregoriusIX		1	augustana: GregoriusIX	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gregoriusmagnus	GregoriusMagnus		2	augustana: GregoriusMagnus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gregory7	gregory7		1	latin_library: gregory7	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gregory_of_tours	Gregory of Tours		10	latin_library: gregorytours	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:grosseteste	Grosseteste		1	augustana: Grosseteste	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:grotius	Grotius		1	augustana: Grotius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:grynaeus_johann_jakob	Grynaeus, Johann Jakob		1	camena: Grynaeus, Johann Jakob	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gualterus	Gualterus		1	augustana: Gualterus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gude_marquard_et_al	Gude, Marquard; et al.		1	camena: Gude, Marquard; et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:guido	Guido		2	augustana: Guido	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:guidovernani	GuidoVernani		1	augustana: GuidoVernani	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:guillelmusconches	GuillelmusConches		2	augustana: GuillelmusConches	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:guillelmustyrensis	GuillelmusTyrensis		1	augustana: GuillelmusTyrensis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gundling_nicolaus_hieronymus	Gundling, Nicolaus Hieronymus		1	camena: Gundling, Nicolaus Hieronymus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gwalther_rudolf	Gwalther, Rudolf		2	camena: Gwalther, Rudolf	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gwinne1	gwinne1		1	latin_library: gwinne1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gwinne2	gwinne2		1	latin_library: gwinne2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gwinne3	gwinne3		1	latin_library: gwinne3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gwinne4	gwinne4		1	latin_library: gwinne4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gwinne5_1	gwinne5_1		1	latin_library: gwinne5_1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gwinne5_2	gwinne5_2		1	latin_library: gwinne5_2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gwinne5_3	gwinne5_3		1	latin_library: gwinne5_3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:gwinne5_4	gwinne5_4		1	latin_library: gwinne5_4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hackspan_theodor	Hackspan, Theodor		1	camena: Hackspan, Theodor	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hadrianus	Hadrianus		2	augustana: Hadrianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:haeretici	Haeretici		1	augustana: Haeretici	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hagenaw	Hagenaw		1	augustana: Hagenaw	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:harsdorffer_georg_philipp	Harsdörffer, Georg Philipp		4	camena: Harsdörffer, Georg Philipp	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hasta	Hasta		1	augustana: Hasta	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hayneccius_martin	Hayneccius, Martin		1	camena: Hayneccius, Martin	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:heimeric	Heimeric		1	augustana: Heimeric	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:heinsius_daniel_et_al	Heinsius, Daniel; et al.		1	camena: Heinsius, Daniel; et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:heinsius_nicolaus_et_al	Heinsius, Nicolaus, et al.		1	camena: Heinsius, Nicolaus, et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:heloisa	Heloisa		1	augustana: Heloisa	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:henricushassia	HenricusHassia		1	augustana: HenricusHassia	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:henry1	henry1		1	latin_library: henry1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:henry2	henry2		1	latin_library: henry2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:henry3	henry3		1	latin_library: henry3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:henrysettimello	henrysettimello		1	latin_library: henrysettimello	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:heraclius	Heraclius		1	augustana: Heraclius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:heresbach_conrad	Heresbach, Conrad		1	camena: Heresbach, Conrad	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hermolaus	Hermolaus		2	augustana: Hermolaus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:herrat	Herrat		1	augustana: Herrat	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hessus_eobanus	Hessus, Eobanus		4	camena: Hessus, Eobanus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hessus_helius_eobanus	Hessus, Helius Eobanus		1	camena: Hessus, Helius Eobanus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hildegard	Hildegard		5	augustana: Hildegard	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hipp	hipp		1	latin_library: hipp	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hirtius	Hirtius		2	augustana: Hirtius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hirtzwig_heinrich	Hirtzwig, Heinrich		1	camena: Hirtzwig, Heinrich	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:histapoll	histapoll		1	latin_library: histapoll	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:histbrit	histbrit		1	latin_library: histbrit	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:historiaapollonii	HistoriaApollonii		1	augustana: HistoriaApollonii	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:historiaaugusta	HistoriaAugusta		30	augustana: HistoriaAugusta	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:historiafratrisdulcini	HistoriaFratrisDulcini		1	augustana: HistoriaFratrisDulcini	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hofmann_caspar	Hofmann, Caspar		1	camena: Hofmann, Caspar	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hofmann_johann_jacob	Hofmann, Johann Jacob		3	camena: Hofmann, Johann Jacob	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:holberg	holberg		2	augustana: Holberg, latin_library: holberg	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:homerus	Homerus		1	augustana: Homerus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hotman_francois	Hotman, François		1	camena: Hotman, François	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hotman_francois_et_al	Hotman, François; et al.		1	camena: Hotman, François; et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hrabanus	Hrabanus		3	augustana: Hrabanus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hrotsvitha	Hrotsvitha		2	augustana: Hrotsvitha	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hugeburc	Hugeburc		2	augustana: Hugeburc	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hugo	Hugo		2	augustana: Hugo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hugo_of_st_victor	Hugo of St. Victor		7	latin_library: hugo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hugoprimas	HugoPrimas		1	augustana: HugoPrimas	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hulsemannus_ioannes_et_al	Hulsemannus, Ioannes et al.		1	camena: Hulsemannus, Ioannes et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hus	Hus		2	augustana: Hus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hutten_ulrich	Hutten, Ulrich		1	camena: Hutten, Ulrich	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hydatiuschronicon	hydatiuschronicon		1	latin_library: hydatiuschronicon	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hydatiusfasti	hydatiusfasti		1	latin_library: hydatiusfasti	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hyginus	Hyginus		8	augustana: Hyginus, latin_library: hyginus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:hymni	hymni		1	latin_library: hymni	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:iabervocius	iabervocius		1	latin_library: iabervocius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:iacobus_de_voragine_historia_de_sancta_marina_virgine	Iacobus de Voragine: Historia de sancta Marina virgine		23	latin_library: voragine	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ilias	ilias		1	latin_library: ilias	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:imperiali_giovanni	Imperiali, Giovanni		2	camena: Imperiali, Giovanni	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:index	Index		2	augustana: Index	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:innocent1	innocent1		1	latin_library: innocent1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:innocent2	innocent2		1	latin_library: innocent2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:inquisitio	inquisitio		1	latin_library: inquisitio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:inscriptions	inscriptions		1	latin_library: inscriptions	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ioachim	Ioachim		1	augustana: Ioachim	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:iohannescapua	IohannesCapua		1	augustana: IohannesCapua	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:iohannesgarlandia	IohannesGarlandia		1	augustana: IohannesGarlandia	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:iohanneshauvilla	IohannesHauvilla		1	augustana: IohannesHauvilla	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:iohannessaresberiensis	IohannesSaresberiensis		1	augustana: IohannesSaresberiensis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:iohannessaxonia	IohannesSaxonia		1	augustana: IohannesSaxonia	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:iordanes1	iordanes1		1	latin_library: iordanes1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:iordanes2	iordanes2		1	latin_library: iordanes2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:isidore_of_seville	Isidore of Seville		24	latin_library: isidore	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:isidorus	Isidorus		2	augustana: Isidorus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:iunillus	Iunillus		1	augustana: Iunillus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:iustinianus	Iustinianus		1	augustana: Iustinianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:iustinus	Iustinus		1	augustana: Iustinus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:iuvencus	Iuvencus		1	augustana: Iuvencus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:jacob_balde_sj	Jacob Balde SJ		1	camena: Jacob Balde SJ	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:jacob_sj_balde	Jacob SJ Balde		1	camena: Jacob SJ Balde	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:jacobusvoragine	JacobusVoragine		1	augustana: JacobusVoragine	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:janus1	janus1		1	latin_library: janus1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:janus2	janus2		1	latin_library: janus2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:jaures	Jaures		1	augustana: Jaures	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:johann_hildebrand_withof	Johann Hildebrand Withof		3	latin_library: withof	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:johannes	johannes		1	latin_library: johannes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:john_iii	John III		74	latin_library: bible	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:jonston_jan	Jonston, Jan		6	camena: Jonston, Jan	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:josephus_addison_ad_insignissimum_virum	JOSEPHUS ADDISON: AD INSIGNISSIMUM VIRUM		7	latin_library: addison	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:junillus	junillus		1	latin_library: junillus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:junius_hadrianus	Junius, Hadrianus		2	camena: Junius, Hadrianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:junius_melchior	Junius, Melchior		1	camena: Junius, Melchior	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:justin	Justin		2	latin_library: justin	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:justinian	Justinian		63	latin_library: justinian	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:kahl_johann	Kahl, Johann		1	camena: Kahl, Johann	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:kaldenbach_christoph	Kaldenbach, Christoph		2	camena: Kaldenbach, Christoph	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:kalila	kalila		2	augustana: Kalila, latin_library: kalila	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:karolusleo	KarolusLeo		1	augustana: KarolusLeo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:kepler	kepler		5	augustana: Kepler, latin_library: kepler	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:klotz_christian_adolph	Klotz, Christian Adolph		1	camena: Klotz, Christian Adolph	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:knichen_rudolf_gottfried_von	Knichen, Rudolf Gottfried von		1	camena: Knichen, Rudolf Gottfried von	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:knipschild_philipp	Knipschild, Philipp		1	camena: Knipschild, Philipp	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:konig_georg_matthias	König, Georg Matthias		1	camena: König, Georg Matthias	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:kreihing_johannes_sj	Kreihing, Johannes SJ		1	camena: Kreihing, Johannes SJ	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lacroze_maturin_veyssiere_de_adressat	Lacroze, Maturin Veyssière de [Adressat]		1	camena: Lacroze, Maturin Veyssière de [Adressat]	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lactantius	Lactantius		7	augustana: Lactantius, latin_library: lactantius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:laidcenn	Laidcenn		1	augustana: Laidcenn	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:landor1795	landor1795		1	latin_library: landor1795	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:landor1806	landor1806		1	latin_library: landor1806	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:landor1810	landor1810		1	latin_library: landor1810	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:landor_1858	landor_1858		1	latin_library: landor_1858	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lang_franz	Lang, Franz		1	camena: Lang, Franz	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lange_johann	Lange, Johann		1	camena: Lange, Johann	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:languet_hubert	Languet, Hubert		2	camena: Languet, Hubert	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lanuvina	Lanuvina		1	augustana: Lanuvina	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lapis	Lapis		1	augustana: Lapis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:laudatioturiae	LaudatioTuriae		1	augustana: LaudatioTuriae	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lauspisonis	LausPisonis		2	augustana: LausPisonis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lauterbach_johann	Lauterbach, Johann		3	camena: Lauterbach, Johann	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lauterbach_wolfgang_adam	Lauterbach, Wolfgang Adam		1	camena: Lauterbach, Wolfgang Adam	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:legenda_stephani	legenda_stephani		1	latin_library: legenda_stephani	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:legesxii	LegesXII		1	augustana: LegesXII	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:leibniz	Leibniz		2	augustana: Leibniz	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:leidradus	Leidradus		1	augustana: Leidradus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lemnius_simon	Lemnius, Simon		1	camena: Lemnius, Simon	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:leo1	leo1		1	latin_library: leo1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:leo2	leo2		1	latin_library: leo2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:leo3	leo3		1	latin_library: leo3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:leo_the_great	Leo the Great		2	latin_library: leothegreat	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:leoxiii	LeoXIII		2	augustana: LeoXIII	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lexvespasiani	LexVespasiani		1	augustana: LexVespasiani	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:leyser_polycarp	Leyser, Polycarp		1	camena: Leyser, Polycarp	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lhomond_historiae	lhomond_historiae		1	latin_library: lhomond_historiae	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lhomond_viris	lhomond_viris		1	latin_library: lhomond_viris	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:libavius_andreas	Libavius, Andreas		1	camena: Libavius, Andreas	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:libellus	Libellus		1	augustana: Libellus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:liberignium	LiberIgnium		1	augustana: LiberIgnium	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:liberpontificalis1	liberpontificalis1		1	latin_library: liberpontificalis1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lichtenberg	Lichtenberg		2	augustana: Lichtenberg	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:link_wenzeslaus	Link, Wenzeslaus		1	camena: Link, Wenzeslaus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:linne	Linne		2	augustana: Linne	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:liviusandronicus	LiviusAndronicus		1	augustana: LiviusAndronicus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:locher_jakob	Locher, Jakob		2	camena: Locher, Jakob	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:loescher_abraham	Loescher, Abraham		1	camena: Loescher, Abraham	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lomonosov	Lomonosov		6	augustana: Lomonosov	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:longicampianus	Longicampianus		2	augustana: Longicampianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lonicer_philipp_et_al	Lonicer, Philipp, et al.		1	camena: Lonicer, Philipp, et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lonitzer_adam	Lonitzer, Adam		1	camena: Lonitzer, Adam	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lorichius_johannes	Lorichius, Johannes		1	camena: Lorichius, Johannes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lossius_lucas_adressat	Lossius, Lucas [Adressat]		1	camena: Lossius, Lucas [Adressat]	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lotichius_johann_peter	Lotichius, Johann Peter		1	camena: Lotichius, Johann Peter	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lotichius_secundus_petrus	Lotichius Secundus, Petrus		1	camena: Lotichius Secundus, Petrus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lubinus_eilhardus	Lubinus, Eilhardus		1	camena: Lubinus, Eilhardus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lucius_johannes	Lucius, Johannes		1	camena: Lucius, Johannes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:luciusampelius	LuciusAmpelius		1	augustana: LuciusAmpelius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lucretius	Lucretius		3	augustana: Lucretius, latin_library: lucretius, perseus: phi0550	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ludusdeantichristo	LudusDeAntichristo		1	augustana: LudusDeAntichristo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lupoldus_de_bebenburg	Lupoldus de Bebenburg		1	camena: Lupoldus de Bebenburg	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lupus	Lupus		1	augustana: Lupus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:luther	Luther		1	augustana: Luther	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:luther_95	luther_95		1	latin_library: luther_95	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:luther_lteramus	luther_lteramus		1	latin_library: luther_lteramus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:luther_martin_et_al	Luther, Martin; et al.		1	camena: Luther, Martin; et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:luther_praef	luther_praef		1	latin_library: luther_praef	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:lycosthenes_conrad	Lycosthenes, Conrad		2	camena: Lycosthenes, Conrad	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:macarius	macarius		1	latin_library: macarius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:macarius1	macarius1		1	latin_library: macarius1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:magirus_tobias	Magirus, Tobias		1	camena: Magirus, Tobias	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:magnacarta	magnacarta		2	augustana: MagnaCarta, latin_library: magnacarta	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:maidstone	maidstone		1	latin_library: maidstone	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:makin	Makin		2	augustana: Makin	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:malaterra1	malaterra1		1	latin_library: malaterra1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:malaterra2	malaterra2		1	latin_library: malaterra2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:malaterra3	malaterra3		1	latin_library: malaterra3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:malaterra4	malaterra4		1	latin_library: malaterra4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:malleus	Malleus		1	augustana: Malleus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:manilius	Manilius		1	augustana: Manilius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:manilius1	manilius1		1	latin_library: manilius1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:manilius2	manilius2		1	latin_library: manilius2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:manilius3	manilius3		1	latin_library: manilius3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:manilius4	manilius4		1	latin_library: manilius4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:manilius5	manilius5		1	latin_library: manilius5	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:map	Map		1	augustana: Map	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:mapps1	mapps1		1	latin_library: mapps1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:mapps2	mapps2		1	latin_library: mapps2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:marbodus	marbodus		1	latin_library: marbodus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:marcellinus1	marcellinus1		1	latin_library: marcellinus1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:marcellinus2	marcellinus2		1	latin_library: marcellinus2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:marsilius	Marsilius		1	augustana: Marsilius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:martial	Martial		3	latin_library: martial, perseus: phi1294	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:martialis	Martialis		4	augustana: Martialis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:martianus	Martianus		1	augustana: Martianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:martin_of_braga_versus	Martin of Braga: Versus		12	latin_library: martinbraga	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:martinusbraga	MartinusBraga		12	augustana: MartinusBraga	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:marullo	marullo		1	latin_library: marullo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:marx	marx		3	augustana: Marx, latin_library: marx	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:masen_jacob_sj	Masen, Jacob SJ		3	camena: Masen, Jacob SJ	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:masen_jakob	Masen, Jakob		1	camena: Masen, Jakob	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:masen_jakob_sj	Masen, Jakob SJ		3	camena: Masen, Jakob SJ	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:matthaeusaquasparta	MatthaeusAquasparta		2	augustana: MatthaeusAquasparta	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:matthiae_christian	Matthiae, Christian		1	camena: Matthiae, Christian	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:maximianus	maximianus		1	latin_library: maximianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:maximilianus	Maximilianus		1	augustana: Maximilianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:may_title_page	May: Title Page		7	latin_library: may	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:meibom_heinrich	Meibom, Heinrich		1	camena: Meibom, Heinrich	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:melanchthon	melanchthon		6	augustana: Melanchthon, latin_library: melanchthon	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:melanchthon_philipp	Melanchthon, Philipp		2	camena: Melanchthon, Philipp	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:mencke_friedrich_otto	Mencke, Friedrich Otto		1	camena: Mencke, Friedrich Otto	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:micraelius_johannes	Micraelius, Johannes		1	camena: Micraelius, Johannes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:micyllus_iacobus	Micyllus, Iacobus		1	camena: Micyllus, Iacobus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:miechow	Miechow		1	augustana: Miechow	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:milton	Milton		2	augustana: Milton	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:milton_quintnov	milton_quintnov		1	latin_library: milton_quintnov	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:minucius	minucius		1	latin_library: minucius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:minucius_felix_marcus	Minucius Felix, Marcus		1	perseus: stoa0203	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:mirabilia	mirabilia		1	latin_library: mirabilia	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:mirabilia1	mirabilia1		1	latin_library: mirabilia1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:modinst	modinst		1	latin_library: modinst	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:modoinus	Modoinus		2	augustana: Modoinus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:monastgall	MonastGall		1	augustana: MonastGall	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:montanus	montanus		1	latin_library: montanus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:more	more		1	latin_library: more	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:morhof_daniel_georg	Morhof, Daniel Georg		2	camena: Morhof, Daniel Georg	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:moritz_von_sachsen_et_al	Moritz von Sachsen et al.		1	camena: Moritz von Sachsen et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:morus	Morus		2	augustana: Morus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:moscherosch_johann_michael	Moscherosch, Johann Michael		13	camena: Moscherosch, Johann Michael	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:mueller	Mueller		1	augustana: Mueller	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:mussatus	Mussatus		4	augustana: Mussatus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nadasdy_ferenc	Nádasdy, Ferenc		1	camena: Nádasdy, Ferenc	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:naevius	naevius		2	augustana: Naevius, latin_library: naevius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:namatianus	Namatianus		1	augustana: Namatianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:naogeorg_thomas	Naogeorg, Thomas		7	camena: Naogeorg, Thomas	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:naugerius	Naugerius		1	augustana: Naugerius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nausea_friedrich_adressat	Nausea, Friedrich [Adressat]		1	camena: Nausea, Friedrich [Adressat]	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:navagero	navagero		1	latin_library: navagero	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nemesianus1	nemesianus1		1	latin_library: nemesianus1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nemesianus2	nemesianus2		1	latin_library: nemesianus2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nemesianus3	nemesianus3		1	latin_library: nemesianus3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nemesianus4	nemesianus4		1	latin_library: nemesianus4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nepos	Nepos		1	augustana: Nepos	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nepos_cornelius	Nepos, Cornelius		25	perseus: phi0588	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nepos_praefatio	Nepos: Praefatio		1	latin_library: nepos	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:neugebauer_salomon	Neugebauer, Salomon		1	camena: Neugebauer, Salomon	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:neumayr_franciscus_sj	Neumayr, Franciscus SJ		1	camena: Neumayr, Franciscus SJ	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:newton_capita	newton_capita		1	latin_library: newton_capita	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:newton_regulae	newton_regulae		1	latin_library: newton_regulae	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:newton_scholium	newton_scholium		1	latin_library: newton_scholium	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nigellus	Nigellus		1	augustana: Nigellus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nithardus	Nithardus		1	augustana: Nithardus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nithardus1	nithardus1		1	latin_library: nithardus1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nithardus2	nithardus2		1	latin_library: nithardus2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nithardus3	nithardus3		1	latin_library: nithardus3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nithardus4	nithardus4		1	latin_library: nithardus4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nobilis	Nobilis		1	augustana: Nobilis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:nolte_johann_friedrich	Nolte, Johann Friedrich		1	camena: Nolte, Johann Friedrich	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:notitia	Notitia		1	augustana: Notitia	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:notitia1	notitia1		1	latin_library: notitia1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:notitia2	notitia2		1	latin_library: notitia2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:novatian	novatian		1	latin_library: novatian	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:obsequens	obsequens		1	latin_library: obsequens	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ockham	Ockham		1	augustana: Ockham	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:oersted	Oersted		1	augustana: Oersted	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:opinionesdamnatae	OpinionesDamnatae		1	augustana: OpinionesDamnatae	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:opitz_martin	Opitz, Martin		1	camena: Opitz, Martin	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:opitz_martin_adressat	Opitz, Martin [Adressat]		1	camena: Opitz, Martin [Adressat]	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:opsopoeus_vincentius_delius_matthias	Opsopoeus, Vincentius; Delius, Matthias		1	camena: Opsopoeus, Vincentius; Delius, Matthias	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:oratio_stephani	oratio_stephani		1	latin_library: oratio_stephani	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:oresmius	oresmius		1	latin_library: oresmius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:origo	origo		1	latin_library: origo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:orosius	Orosius		7	latin_library: orosius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:osius_hieronymus	Osius, Hieronymus		1	camena: Osius, Hieronymus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:otto_of_freising	Otto of Freising		5	latin_library: ottofreising	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:owen	owen		2	augustana: Owen, latin_library: owen	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pantaleon_heinrich	Pantaleon, Heinrich		1	camena: Pantaleon, Heinrich	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pareus_daniel	Pareus, Daniel		1	camena: Pareus, Daniel	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pareus_david_1548_1622_und_johann_philipp_1576_1648	Pareus, David (1548-1622) und Johann Philipp (1576-1648)		1	camena: Pareus, David (1548-1622) und Johann Philipp (1576-1648)	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:paris	paris		1	latin_library: paris	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pascal	Pascal		1	augustana: Pascal	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pascoli_catull	pascoli_catull		1	latin_library: pascoli_catull	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pascoli_iug	pascoli_iug		1	latin_library: pascoli_iug	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pascoli_laur	pascoli_laur		1	latin_library: pascoli_laur	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pascoli_sen	pascoli_sen		1	latin_library: pascoli_sen	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pascoli_veianius	pascoli_veianius		1	latin_library: pascoli_veianius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:passerat	passerat		1	latin_library: passerat	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:passioscil	PassioScil		1	augustana: PassioScil	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:patricius1	patricius1		1	latin_library: patricius1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:patricius2	patricius2		1	latin_library: patricius2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:patrick	Patrick		2	augustana: Patrick	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:paul_the_deacon	Paul the Deacon		24	latin_library: pauldeacon	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:paulinus	Paulinus		2	augustana: Paulinus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:paulinus_poemata	paulinus_poemata		1	latin_library: paulinus_poemata	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:paulinuspella	PaulinusPella		1	augustana: PaulinusPella	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:paulusbernriedensis	PaulusBernriedensis		1	augustana: PaulusBernriedensis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:paulusdiaconus	PaulusDiaconus		5	augustana: PaulusDiaconus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:paxwestphal	PaxWestphal		2	augustana: PaxWestphal	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:peifer	Peifer		1	augustana: Peifer	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:peifer_david	Peifer, David		2	camena: Peifer, David	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pelagius	Pelagius		1	augustana: Pelagius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pena_petrus	Pena, Petrus		1	camena: Pena, Petrus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:perp	perp		1	latin_library: perp	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:persius	Persius		4	augustana: Persius, latin_library: persius, perseus: phi0969	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pervig	pervig		1	latin_library: pervig	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pervigilium	Pervigilium		1	augustana: Pervigilium	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:petrarca	Petrarca		4	augustana: Petrarca	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:petrarch_ep1	petrarch_ep1		1	latin_library: petrarch_ep1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:petrarch_numa	petrarch_numa		1	latin_library: petrarch_numa	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:petrarch_rom	petrarch_rom		1	latin_library: petrarch_rom	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:petrarchmedicus	petrarchmedicus		1	latin_library: petrarchmedicus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:petronius1	petronius1		1	latin_library: petronius1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:petronius_arbiter	Petronius Arbiter		1	perseus: phi0972	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:petroniusfrag	petroniusfrag		1	latin_library: petroniusfrag	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:petruslombardus	PetrusLombardus		1	augustana: PetrusLombardus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:peutinger_konrad	Peutinger, Konrad		1	camena: Peutinger, Konrad	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pexenfelder_michael_sj	Pexenfelder, Michael, SJ		2	camena: Pexenfelder, Michael, SJ	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:phaedrapp	phaedrapp		1	latin_library: phaedrapp	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:phaedrus	Phaedrus		3	augustana: Phaedrus, latin_library: phaedrus, perseus: phi0975	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:philippe_de_alegambe	Philippe de Alegambe		1	camena: Philippe de Alegambe	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:piccart_michael	Piccart, Michael		1	camena: Piccart, Michael	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:piccolomini	Piccolomini		2	augustana: Piccolomini	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:piccolomini_carmen	piccolomini_carmen		1	latin_library: piccolomini_carmen	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:piccolomini_ep1	piccolomini_ep1		1	latin_library: piccolomini_ep1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:piccolomini_ep2	piccolomini_ep2		1	latin_library: piccolomini_ep2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:piccolomini_ep3	piccolomini_ep3		1	latin_library: piccolomini_ep3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:piccolomini_ep4	piccolomini_ep4		1	latin_library: piccolomini_ep4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:piccolomini_ep5	piccolomini_ep5		1	latin_library: piccolomini_ep5	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:piccolomini_ep6	piccolomini_ep6		1	latin_library: piccolomini_ep6	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:piccolomini_turcos	piccolomini_turcos		1	latin_library: piccolomini_turcos	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pico	Pico		1	augustana: Pico	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pincier_johann	Pincier, Johann		1	camena: Pincier, Johann	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:planctus	planctus		1	latin_library: planctus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pliniusminor	PliniusMinor		1	augustana: PliniusMinor	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pliny_panegyricus	pliny_panegyricus		1	latin_library: pliny_panegyricus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pliny_the_younger	Pliny, the Younger		1	perseus: phi1318	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:poetaastiensis	PoetaAstiensis		1	augustana: PoetaAstiensis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:poggio	poggio		2	augustana: Poggio, latin_library: poggio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pomponatius	Pomponatius		4	augustana: Pomponatius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pomponius	Pomponius		2	augustana: Pomponius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pomponius1	pomponius1		1	latin_library: pomponius1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pomponius2	pomponius2		1	latin_library: pomponius2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pomponius3	pomponius3		1	latin_library: pomponius3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pontano	pontano		4	augustana: Pontano, latin_library: pontano	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pontanus_iacobus	Pontanus, Iacobus		2	camena: Pontanus, Iacobus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pontanus_jacobus_sj	Pontanus, Jacobus SJ		2	camena: Pontanus, Jacobus SJ	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:porcellus	Porcellus		1	augustana: Porcellus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:poree	poree		2	augustana: Poree, latin_library: poree	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:porphyrius	porphyrius		1	latin_library: porphyrius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:porsius_heinrich	Porsius, Heinrich		1	camena: Porsius, Heinrich	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:posthius_iohannis	Posthius, Iohannis		3	camena: Posthius, Iohannis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:posthius_johannis	Posthius, Johannis		1	camena: Posthius, Johannis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:praetorius	Praetorius		4	augustana: Praetorius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:precatiomartis	PrecatioMartis		1	augustana: PrecatioMartis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:priapea	priapea		4	augustana: Priapea, latin_library: priapea	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:priscianus	Priscianus		2	augustana: Priscianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:proba	Proba		1	augustana: Proba	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:professio	professio		1	latin_library: professio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:propertius	Propertius		1	latin_library: prop	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:propertius_sextus	Propertius, Sextus		1	perseus: phi0620	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:prosper	Prosper		3	augustana: Prosper	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:prosperus_epistola	prosperus_epistola		1	latin_library: prosperus_epistola	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:prosperus_rufinum	prosperus_rufinum		1	latin_library: prosperus_rufinum	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:prosperus_sententiae	prosperus_sententiae		1	latin_library: prosperus_sententiae	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:protospatarius	protospatarius		1	latin_library: protospatarius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:prudentius	Prudentius		9	perseus: stoa0238	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:prudentius_viii	Prudentius VIII		13	latin_library: prudentius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pseudo_caesar	Pseudo-Caesar		3	perseus: phi0426	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:psplato_amatores	psplato_amatores		1	latin_library: psplato_amatores	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:psplato_demodocus	psplato_demodocus		1	latin_library: psplato_demodocus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:psplato_eryxias	psplato_eryxias		1	latin_library: psplato_eryxias	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:psplato_halcyon	psplato_halcyon		1	latin_library: psplato_halcyon	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:psplato_iusto	psplato_iusto		1	latin_library: psplato_iusto	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:psplato_minos	psplato_minos		1	latin_library: psplato_minos	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:psplato_sisyphus	psplato_sisyphus		1	latin_library: psplato_sisyphus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:psplato_virtu	psplato_virtu		1	latin_library: psplato_virtu	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:publilius	Publilius		2	augustana: Publilius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:pueritiaiesu	PueritiaIesu		1	augustana: PueritiaIesu	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:puteanus_erycius	Puteanus, Erycius		4	camena: Puteanus, Erycius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:quintilian	Quintilian		3	latin_library: quintilian, perseus: phi1002	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:quintilianus	Quintilianus		1	augustana: Quintilianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:quintus_tullius_cicero	Quintus Tullius Cicero		1	perseus: phi0478	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:raimundusbiterris	RaimundusBiterris		1	augustana: RaimundusBiterris	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ramusio	Ramusio		1	augustana: Ramusio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:raoul	raoul		1	latin_library: raoul	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:rapinus	Rapinus		1	augustana: Rapinus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:readme1998	readme1998		1	latin_library: readme1998	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:readme1999	readme1999		1	latin_library: readme1999	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:readme2000	readme2000		1	latin_library: readme2000	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:readme2001	readme2001		1	latin_library: readme2001	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:readme2002	readme2002		1	latin_library: readme2002	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:readme2003	readme2003		1	latin_library: readme2003	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:readme2004	readme2004		1	latin_library: readme2004	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:readme2006	readme2006		1	latin_library: readme2006	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:regimen	Regimen		1	augustana: Regimen	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:regula	regula		1	latin_library: regula	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:reinesius_thomas	Reinesius, Thomas		3	camena: Reinesius, Thomas	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:reinesius_thomas_bose_johann_andreas	Reinesius, Thomas; Bose, Johann Andreas		2	camena: Reinesius, Thomas; Bose, Johann Andreas	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:reinkingk_theodor_von	Reinkingk, Theodor von		1	camena: Reinkingk, Theodor von	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:remmius	Remmius		1	augustana: Remmius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:reposianus	reposianus		1	latin_library: reposianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:rettenpacher_simon_osb	Rettenpacher, Simon, OSB		2	camena: Rettenpacher, Simon, OSB	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:reuchlin	Reuchlin		1	augustana: Reuchlin	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:reusner_nicolaus	Reusner, Nicolaus		4	camena: Reusner, Nicolaus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:reusner_nikolaus	Reusner, Nikolaus		1	camena: Reusner, Nikolaus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:rhetores	rhetores		2	augustana: Rhetores, latin_library: rhetores	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:rhumel_johann_conrad	Rhumel, Johann Conrad		1	camena: Rhumel, Johann Conrad	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:rhumelius_johann_konrad	Rhumelius, Johann Konrad		1	camena: Rhumelius, Johann Konrad	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ricardussophista	RicardusSophista		1	augustana: RicardusSophista	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:richerus1	richerus1		1	latin_library: richerus1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:richerus2	richerus2		1	latin_library: richerus2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:richerus3	richerus3		1	latin_library: richerus3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:richerus4	richerus4		1	latin_library: richerus4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:richter_georg	Richter, Georg		1	camena: Richter, Georg	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:rimbaud	rimbaud		2	augustana: Rimbaud, latin_library: rimbaud	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ritchie	ritchie		1	latin_library: ritchie	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:rittershausen_konrad_rittershausen_georg_rittershausen_nikolaus	Rittershausen, Konrad; Rittershausen, Georg; Rittershausen, Nikolaus		1	camena: Rittershausen, Konrad; Rittershausen, Georg; Rittershausen, Nikolaus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:rittershusius_konrad	Rittershusius, Konrad		2	camena: Rittershusius, Konrad	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:rogeriusapulus	RogeriusApulus		2	augustana: RogeriusApulus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:rosalechius_joachim	Rosalechius, Joachim		1	camena: Rosalechius, Joachim	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:roscelinus	Roscelinus		1	augustana: Roscelinus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:rossi_gian_vittorio	Rossi, Gian Vittorio		1	camena: Rossi, Gian Vittorio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ruaeus	ruaeus		1	latin_library: ruaeus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ruodlieb	Ruodlieb		2	augustana: Ruodlieb	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:rutilius	rutilius		1	latin_library: rutilius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:rutiliuslupus	rutiliuslupus		1	latin_library: rutiliuslupus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sabinus1	sabinus1		1	latin_library: sabinus1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sabinus2	sabinus2		1	latin_library: sabinus2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sabinus3	sabinus3		1	latin_library: sabinus3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sabinus_georg	Sabinus, Georg		1	camena: Sabinus, Georg	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sacchini_francesco	Sacchini, Francesco		1	camena: Sacchini, Francesco	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sall_frag	sall_frag		1	latin_library: sall_frag	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:salutati	Salutati		2	augustana: Salutati	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:salvianus	Salvianus		1	augustana: Salvianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sannazarius	Sannazarius		3	augustana: Sannazarius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sannazaro1	sannazaro1		1	latin_library: sannazaro1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sannazaro2	sannazaro2		1	latin_library: sannazaro2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sarbievius	Sarbievius		1	augustana: Sarbievius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:saumaise_claude_de	Saumaise, Claude de		1	camena: Saumaise, Claude de	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:scaliger_joseph_juste	Scaliger, Joseph Juste		1	camena: Scaliger, Joseph Juste	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:scarlattini_ottavio	Scarlattini, Ottavio		1	camena: Scarlattini, Ottavio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:scbaccanalibus	scbaccanalibus		1	latin_library: scbaccanalibus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:schede_paulus_melissus	Schede, Paulus Melissus		5	camena: Schede, Paulus Melissus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:schelhammer_gunther_christoph_et_al	Schelhammer, Günther Christoph; et al.		1	camena: Schelhammer, Günther Christoph; et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:schoepper_iacob	Schoepper, Iacob		1	camena: Schoepper, Iacob	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:schopenhauer	Schopenhauer		2	augustana: Schopenhauer	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:schoppe_caspar_et_al	Schoppe, Caspar; et al.		1	camena: Schoppe, Caspar; et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:schopper_hartmann	Schopper, Hartmann		1	camena: Schopper, Hartmann	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:schroder_andreas	Schröder, Andreas		1	camena: Schröder, Andreas	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:schurtzfleisch_konrad_samuel	Schurtzfleisch, Konrad Samuel		1	camena: Schurtzfleisch, Konrad Samuel	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:schurzfleisch_konrad_samuel	Schurzfleisch, Konrad Samuel		3	camena: Schurzfleisch, Konrad Samuel	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:schwalbach_johann_georg	Schwalbach, Johann Georg		1	camena: Schwalbach, Johann Georg	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:scriptores_historiae_augustae	Scriptores Historiae Augustae		60	latin_library: sha, perseus: phi2331	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sdg	SDG		2	augustana: SDG	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:seckerwitz_johann	Seckerwitz, Johann		1	camena: Seckerwitz, Johann	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:secundus	Secundus		2	augustana: Secundus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sedulius	Sedulius		3	augustana: Sedulius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sedulius1	sedulius1		1	latin_library: sedulius1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sedulius2	sedulius2		1	latin_library: sedulius2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sedulius3	sedulius3		1	latin_library: sedulius3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sedulius4	sedulius4		1	latin_library: sedulius4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sedulius5	sedulius5		1	latin_library: sedulius5	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:seiler_abraham_et_al	Seiler, Abraham; et al.		1	camena: Seiler, Abraham; et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:selnecker_nikolaus	Selnecker, Nikolaus		1	camena: Selnecker, Nikolaus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:seneca_fragmenta	seneca_fragmenta		1	latin_library: seneca_fragmenta	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:seneca_suasoriae	seneca_suasoriae		1	latin_library: seneca_suasoriae	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:seneca_the_elder	Seneca the Elder		5	latin_library: seneca, perseus: phi1014	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sennert_daniel	Sennert, Daniel		2	camena: Sennert, Daniel	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:septsap	septsap		1	latin_library: septsap	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sextus	Sextus		1	augustana: Sextus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:siber_adam	Siber, Adam		4	camena: Siber, Adam	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sidney_philip_adressat	Sidney, Philip [Adressat]		1	camena: Sidney, Philip [Adressat]	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sidonius	Sidonius		2	augustana: Sidonius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sidonius1	sidonius1		1	latin_library: sidonius1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sidonius2	sidonius2		1	latin_library: sidonius2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sidonius3	sidonius3		1	latin_library: sidonius3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sidonius4	sidonius4		1	latin_library: sidonius4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sidonius5	sidonius5		1	latin_library: sidonius5	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sidonius6	sidonius6		1	latin_library: sidonius6	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sidonius7	sidonius7		1	latin_library: sidonius7	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sidonius8	sidonius8		1	latin_library: sidonius8	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sidonius9	sidonius9		1	latin_library: sidonius9	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sidonius_apollinaris	Sidonius Apollinaris		2	perseus: stoa0261	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sidoniuscarmina	sidoniuscarmina		1	latin_library: sidoniuscarmina	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sigebert_script	sigebert_script		1	latin_library: sigebert_script	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sigebert_vitabrevior	sigebert_vitabrevior		1	latin_library: sigebert_vitabrevior	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:siger	Siger		2	augustana: Siger	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sigismundus	Sigismundus		1	augustana: Sigismundus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:silius	Silius		2	augustana: Silius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:silius_italicus	Silius Italicus		2	latin_library: silius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:silius_italicus_tiberius_catius	Silius Italicus, Tiberius Catius		1	perseus: phi1345	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sleidanus_johannes_iustinus_gobler	Sleidanus, Johannes; Iustinus Gobler		1	camena: Sleidanus, Johannes; Iustinus Gobler	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:smarius	smarius		1	latin_library: smarius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:solet	solet		1	latin_library: solet	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:solinus1	solinus1		1	latin_library: solinus1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:solinus1a	solinus1a		1	latin_library: solinus1a	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:solinus2	solinus2		1	latin_library: solinus2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:solinus2a	solinus2a		1	latin_library: solinus2a	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:solinus3	solinus3		1	latin_library: solinus3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:solinus3a	solinus3a		1	latin_library: solinus3a	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:solinus4	solinus4		1	latin_library: solinus4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:solinus4a	solinus4a		1	latin_library: solinus4a	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:solinus5	solinus5		1	latin_library: solinus5	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sommersberg_friedrich_wilhelm_von	Sommersberg, Friedrich Wilhelm von		1	camena: Sommersberg, Friedrich Wilhelm von	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sozzini_fausto_et_al	Sozzini, Fausto; et al.		1	camena: Sozzini, Fausto; et al.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:spartanus_hieronymus	Spartanus, Hieronymus		1	camena: Spartanus, Hieronymus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:spener_philipp_jakob	Spener, Philipp Jakob		2	camena: Spener, Philipp Jakob	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:spinoza	Spinoza		1	augustana: Spinoza	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:spinoza_ethica1	spinoza_ethica1		1	latin_library: spinoza_ethica1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:spinoza_ethica2	spinoza_ethica2		1	latin_library: spinoza_ethica2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:spinoza_ethica3	spinoza_ethica3		1	latin_library: spinoza_ethica3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:spinoza_ethica4	spinoza_ethica4		1	latin_library: spinoza_ethica4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:spinoza_ethica5	spinoza_ethica5		1	latin_library: spinoza_ethica5	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:spitzel_gottlieb	Spitzel, Gottlieb		1	camena: Spitzel, Gottlieb	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:st_ambrose	St. Ambrose		4	latin_library: ambrose	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:st_thomas_aquinas_epistola_de_modo_studendi	St. Thomas Aquinas: Epistola de Modo Studendi		84	latin_library: aquinas	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:stella	Stella		1	augustana: Stella	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:stigel_johann	Stigel, Johann		1	camena: Stigel, Johann	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:stummel_christoph	Stummel, Christoph		1	camena: Stummel, Christoph	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sturm_johannes	Sturm, Johannes		1	camena: Sturm, Johannes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:styrzel_johann_georg	Styrzel, Johann Georg		1	camena: Styrzel, Johann Georg	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:suger	Suger		4	augustana: Suger	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sulpicia	sulpicia		2	augustana: Sulpicia, latin_library: sulpicia	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sulpicius	Sulpicius		1	augustana: Sulpicius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sulpiciusseveruschron1	sulpiciusseveruschron1		1	latin_library: sulpiciusseveruschron1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sulpiciusseveruschron2	sulpiciusseveruschron2		1	latin_library: sulpiciusseveruschron2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:sulpiciusseverusmartin	sulpiciusseverusmartin		1	latin_library: sulpiciusseverusmartin	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:summamedicinae	SummaMedicinae		1	augustana: SummaMedicinae	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:symmachus	Symmachus		1	augustana: Symmachus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:symphosius	Symphosius		1	augustana: Symphosius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:syrus	syrus		1	latin_library: syrus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:taubmann_friedrich	Taubmann, Friedrich		3	camena: Taubmann, Friedrich	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:taurellus_nicolaus	Taurellus, Nicolaus		2	camena: Taurellus, Nicolaus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:teissier_antoine	Teissier, Antoine		1	camena: Teissier, Antoine	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:telesio	Telesio		2	augustana: Telesio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:terentianus	Terentianus		1	augustana: Terentianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:tertullian	Tertullian		2	perseus: stoa0275	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:tertullian_adversus_marcionem	Tertullian: Adversus Marcionem		44	latin_library: tertullian	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:tertullianus	Tertullianus		5	augustana: Tertullianus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:the_theodosian_code	The Theodosian Code		16	latin_library: theodosius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:theganus	theganus		1	latin_library: theganus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:theodolus	theodolus		1	latin_library: theodolus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:theodoricus	Theodoricus		4	augustana: Theodoricus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:theodoricusapolda	TheodoricusApolda		1	augustana: TheodoricusApolda	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:theodulfus	Theodulfus		1	augustana: Theodulfus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:theophilus	Theophilus		1	augustana: Theophilus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:thesauro	thesauro		1	latin_library: thesauro	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:thietmar	Thietmar		1	augustana: Thietmar	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:thomas_a_kempis	Thomas à Kempis		4	latin_library: kempis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:thomas_campion	Thomas Campion		8	latin_library: campion	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:thomasaquinas	ThomasAquinas		6	augustana: ThomasAquinas	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:thomasedessa	thomasedessa		1	latin_library: thomasedessa	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:thomasius	Thomasius		1	augustana: Thomasius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:thomaskempis	ThomasKempis		1	augustana: ThomasKempis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:thou_jacques_auguste_de	Thou, Jacques Auguste de		1	camena: Thou, Jacques Auguste de	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:tibullus	Tibullus		7	augustana: Tibullus, latin_library: tib, perseus: phi0660	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:tixier_jean	Tixier, Jean		1	camena: Tixier, Jean	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:tollius_jakob	Tollius, Jakob		1	camena: Tollius, Jakob	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:tomasini_giacomo_filippo	Tomasini, Giacomo Filippo		1	camena: Tomasini, Giacomo Filippo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:trogus	Trogus		1	augustana: Trogus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:tuenger	Tuenger		1	augustana: Tuenger	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:tunger	tunger		1	latin_library: tunger	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:uffenbach_zacharias_conrad_von	Uffenbach, Zacharias Conrad von		1	camena: Uffenbach, Zacharias Conrad von	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ulfila	Ulfila		1	augustana: Ulfila	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:valdes	Valdes		1	augustana: Valdes	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:valeriano_pierio	Valeriano, Pierio		1	camena: Valeriano, Pierio	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:valerius	Valerius		2	augustana: Valerius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:valerius_flaccus	Valerius Flaccus		1	latin_library: valeriusflaccus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:valerius_flaccus_gaius	Valerius Flaccus, Gaius		1	perseus: phi1035	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:valerius_maximus	Valerius Maximus		2	latin_library: valmax, perseus: phi1038	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:valesianus1	valesianus1		1	latin_library: valesianus1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:valesianus2	valesianus2		1	latin_library: valesianus2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:varro	Varro		2	latin_library: varro	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vegetius	Vegetius		1	augustana: Vegetius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vegetius1	vegetius1		1	latin_library: vegetius1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vegetius2	vegetius2		1	latin_library: vegetius2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vegetius3	vegetius3		1	latin_library: vegetius3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vegetius4	vegetius4		1	latin_library: vegetius4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vegius	vegius		1	latin_library: vegius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vell1	vell1		1	latin_library: vell1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vell2	vell2		1	latin_library: vell2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:velleius	Velleius		1	augustana: Velleius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:venantius	venantius		3	augustana: Venantius, latin_library: venantius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:venerable_bede	Venerable Bede		8	latin_library: bede	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vergerius	Vergerius		1	augustana: Vergerius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vespucius	Vespucius		1	augustana: Vespucius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vetuslatina	VetusLatina		1	augustana: VetusLatina	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vicentius	vicentius		1	latin_library: vicentius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vico	Vico		1	augustana: Vico	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vico_orat6	vico_orat6		1	latin_library: vico_orat6	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:victorinus	Victorinus		2	augustana: Victorinus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vida	vida		2	augustana: Vida, latin_library: vida	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vinacci	Vinacci		1	augustana: Vinacci	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:virdung_michael	Virdung, Michael		1	camena: Virdung, Michael	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:virginia_certamen_homepage	Virginia Certamen Homepage		68	latin_library: certamen	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:viriobscuri	ViriObscuri		1	augustana: ViriObscuri	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vitacaroli	vitacaroli		1	latin_library: vitacaroli	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vitalisblesensis	VitalisBlesensis		2	augustana: VitalisBlesensis	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vitruvius	Vitruvius		2	augustana: Vitruvius, latin_library: vitruvius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:vitruvius_pollio	Vitruvius Pollio		1	perseus: phi1056	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:waardenburg	waardenburg		1	latin_library: waardenburg	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:walahfrid	Walahfrid		3	augustana: Walahfrid	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:waltarius1	waltarius1		1	latin_library: waltarius1	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:waltarius2	waltarius2		1	latin_library: waltarius2	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:waltarius3	waltarius3		1	latin_library: waltarius3	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:walter10	walter10		1	latin_library: walter10	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:walter11	walter11		1	latin_library: walter11	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:walter12	walter12		1	latin_library: walter12	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:walter4	walter4		1	latin_library: walter4	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:walter5	walter5		1	latin_library: walter5	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:walter6	walter6		1	latin_library: walter6	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:walter7	walter7		1	latin_library: walter7	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:walter8	walter8		1	latin_library: walter8	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:walter9	walter9		1	latin_library: walter9	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:walter_of_chatillon	Walter of Châtillon		3	latin_library: walter	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:waltharius	Waltharius		2	augustana: Waltharius	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:walton	walton		1	latin_library: walton	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:wassenberg_eberhard	Wassenberg, Eberhard		1	camena: Wassenberg, Eberhard	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:weinrich_melchior	Weinrich, Melchior		1	camena: Weinrich, Melchior	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:weise_christian	Weise, Christian		1	camena: Weise, Christian	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:weitenauer_ignaz_frhr_von_sj	Weitenauer, Ignaz Frhr. von, SJ		2	camena: Weitenauer, Ignaz Frhr. von, SJ	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:weller	Weller		1	augustana: Weller	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:welser_marcus	Welser, Marcus		5	camena: Welser, Marcus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:werdenhagen_johann_angelius_von	Werdenhagen, Johann Angelius von		1	camena: Werdenhagen, Johann Angelius von	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:weston_elizabeth_jane_parthenica_n_libri_iii	Weston, Elizabeth Jane: ParthenicÃ´n libri III.		1	camena: Weston, Elizabeth Jane: ParthenicÃ´n libri III.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:weyhe_eberhard_von	Weyhe, Eberhard von		1	camena: Weyhe, Eberhard von	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:wichgreve_albert	Wichgreve, Albert		1	camena: Wichgreve, Albert	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:widebram_friedrich	Widebram, Friedrich		1	camena: Widebram, Friedrich	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:widl_adam	Widl, Adam		1	camena: Widl, Adam	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:widukind	Widukind		1	augustana: Widukind	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:william_of_tyre	William of Tyre		24	latin_library: williamtyre	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:williamapulia	williamapulia		1	latin_library: williamapulia	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:wipo	Wipo		4	augustana: Wipo	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:witzel_georg	Witzel, Georg		2	camena: Witzel, Georg	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:wmconchesdogma	wmconchesdogma		1	latin_library: wmconchesdogma	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:wmconchesphil	wmconchesphil		1	latin_library: wmconchesphil	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:wowern_johann_von	Wowern, Johann von		2	camena: Wowern, Johann von	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:xanten	xanten		1	latin_library: xanten	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:xylander	Xylander		1	latin_library: xylander	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:zeltner_gustav_georg	Zeltner, Gustav Georg		2	camena: Zeltner, Gustav Georg	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:zeno	Zeno		2	augustana: Zeno	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ziegler_hieronymus	Ziegler, Hieronymus		1	camena: Ziegler, Hieronymus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:ziegler_hieronymus_et_alii	Ziegler, Hieronymus et alii.		2	camena: Ziegler, Hieronymus et alii.	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:zonaras	zonaras		1	latin_library: zonaras	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
+name:zuber_matthaeus	Zuber, Matthaeus		2	camena: Zuber, Matthaeus	author_qid	match the author to a Wikidata item and add qid with these collection keys to authors[] in sources/local.json
